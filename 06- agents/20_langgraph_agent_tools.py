@@ -1,22 +1,19 @@
 # 20 - LangGraph - Agent + Tools (ReAct loop)
-# Library: langgraph, langchain-openai
+# Library: langgraph, langchain-anthropic
 # What it does: LangGraph agent with tools — LLM decides when to call get_weather
 #               and recommend_destination. Uses tools_condition for automatic routing.
-# pip install langgraph langchain-openai requests
+# pip install langgraph langchain-anthropic requests
+#
+# ANTHROPIC_API_KEY is read from the environment (same as the CrewAI examples).
 
 from typing import TypedDict, Annotated
 from langchain_core.messages import HumanMessage, AnyMessage
 from langchain_core.tools import tool
-from langchain_openai import ChatOpenAI
+from langchain_anthropic import ChatAnthropic
 from langgraph.graph import StateGraph, START, END
 from langgraph.graph.message import add_messages
 from langgraph.prebuilt import ToolNode, tools_condition
-from secret_key import openai_key
-import os
 import requests
-
-os.environ["OPENAI_API_KEY"] = openai_key
-
 
 @tool()
 def get_weather(city: str) -> str:
@@ -35,7 +32,7 @@ def recommend_destination(weather_summary: str) -> str:
 
 tools = [get_weather, recommend_destination]
 tool_node = ToolNode(tools)
-model = ChatOpenAI(model="gpt-4o").bind_tools(tools)
+model = ChatAnthropic(model="claude-sonnet-4-6").bind_tools(tools)
 
 
 class State(TypedDict):

@@ -7,9 +7,7 @@
 
 from typing import TypedDict
 from langgraph.graph import StateGraph, START, END
-import os
 import requests
-
 
 # 1. State — shared data that flows through all nodes
 class State(TypedDict):

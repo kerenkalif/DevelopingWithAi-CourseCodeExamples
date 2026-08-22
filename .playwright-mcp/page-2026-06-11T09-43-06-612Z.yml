@@ -1,0 +1,1652 @@
+- generic [active] [ref=e1]:
+  - complementary "כלי נגישות":
+    - generic:
+      - generic:
+        - region "Skip Links":
+          - link "עבור לסרגל הכלים של הנגישות" [ref=e2] [cursor=pointer]:
+            - /url: "#"
+    - button "פתח כלי נגישות" [ref=e3] [cursor=pointer]:
+      - img "פתח כלי נגישות" [ref=e5]
+  - generic [ref=e9]:
+    - generic [ref=e11]:
+      - button [ref=e13] [cursor=pointer]
+      - banner [ref=e16]:
+        - generic [ref=e17]:
+          - link "דרושים IL" [ref=e19] [cursor=pointer]:
+            - /url: /
+            - img "דרושים IL" [ref=e20]
+          - generic [ref=e22]:
+            - link "הסוכנת החכמה" [ref=e24] [cursor=pointer]:
+              - /url: /smartalerts.aspx
+            - button [ref=e27] [cursor=pointer]
+            - link "פרסום משרה" [ref=e30] [cursor=pointer]:
+              - /url: https://www.drushim.co.il/employers
+    - generic [ref=e31]:
+      - generic [ref=e32]:
+        - iframe [ref=e39]:
+          - link [ref=f9e2] [cursor=pointer]:
+            - /url: https://googleads.g.doubleclick.net/pcs/click?xai=AKAOjstOLfXIBZUgYdXDuCzQqnEb95Y5x6HpbqSwKqV0-yLiG3plA_Z3UJAeopJfPstQ5SkDenPiD02wiOURL42L9lOOwadEfWVHDbvqE5pzItoQpI-8SGgre0u1akPnFByDT2iNEOyaQvwxaJ0NjSvb3JS1qMLhkV5S3sZwsyEmpBfmZh3eAOCgiBAlQ49KpKt4q0Kbt3F_vzJVvUy3LxRZzyewh6TSZtS6Iij33Frd03R9jPK9d3tAxu-fQFa2r-4zOgK9GO8uIif8ox-TMOPAGb7axjDiOk-1u8S0iCLi_h5HSeKIgDxxU9r_6xToESUmVCJiiEGta4_ie7wtcVfPhPsfLGuafWwsnC7u2rMJiSmLVitcmyuymq8ElA0vBTi4sbGXNGmtvsI0208ne1qF0yvp2qzY1XHIdB4l&sai=AMfl-YTcvwzfuBIYVvtTGIFRJSgZ4T5uytwHcrZsdmqlp5SXXD-G1qPQHx9UiqhhlwmVsVkJx9l8Lp3vgtrtbnmFWHW4a3Bpc9dDmETSknwjPP3aR7YbrmdY5ZRibgE2FGk7cLZCVqt6aJcxlvLfebZBgB4GIHzxnR0n6d3ErK-YYvbGYBmx3ovRnpCxJvVdQw4L7tfLK2zLCqMaUW1XaILV9DVagvEQ7RMfyaO7Dh9e1BqdbLPnH2CZc8ZWvkaVaBTFUZoys5XEJWaGvytBpXfaTOg7LmOT5R66EzgvvlkeoN9rw4NN_QWzh1Xrn4O3QTScp5t94ibnbNZK5Y9XndOREjqIa4FYvmOrgYs_MoYvPv9TgdrekneSsv4OQ_nTnbTUal21NNpwR5sBtm_oNQ&sig=Cg0ArKJSzImJYGSyM3__&fbs_aeid=%5Bgw_fbsaeid%5D&adurl=https://shorturl.at/sYhyB
+        - generic [ref=e45]:
+          - text: 
+          - generic [ref=e47]:
+            - generic:
+              - generic:
+                - paragraph
+            - generic [ref=e50]:
+              - generic [ref=e51]:
+                - paragraph [ref=e53]: "זה מה שחיפשת:"
+                - generic [ref=e55]:
+                  - combobox [ref=e59]:
+                    - img [ref=e61]
+                    - generic [ref=e62]:
+                      - textbox "חפש/י את העבודה הבאה שלך" [ref=e63]: python developer
+                      - button "clear icon" [ref=e66] [cursor=pointer]: 󰅖
+                  - generic [ref=e70]:
+                    - combobox [ref=e73]:
+                      - img [ref=e75]
+                      - textbox "איפה העבודה הבאה שלך?" [ref=e77]
+                    - text: 󰍝
+                  - button "חיפוש" [ref=e79] [cursor=pointer]:
+                    - generic [ref=e80]: חיפוש
+              - generic [ref=e81]:
+                - paragraph [ref=e84]: "אפשרויות סינון:"
+                - generic [ref=e86]:
+                  - button "קטגוריה" [ref=e88] [cursor=pointer]:
+                    - generic [ref=e89]: קטגוריה
+                  - button "תחום" [ref=e92] [cursor=pointer]:
+                    - generic [ref=e93]: תחום
+                  - button "שנות ניסיון" [ref=e96] [cursor=pointer]:
+                    - generic [ref=e97]: שנות ניסיון
+                  - button "היקף משרה" [ref=e100] [cursor=pointer]:
+                    - generic [ref=e101]: היקף משרה
+                  - button "ללא קורות חיים" [ref=e104] [cursor=pointer]:
+                    - generic [ref=e105]: ללא קורות חיים
+      - generic [ref=e107]:
+        - 'heading "דרושים python developer: מצאנו 32 הצעות עבודה חדשות עבורך" [level=1] [ref=e108]'
+        - list [ref=e110]:
+          - listitem [ref=e111]:
+            - link "דרושים" [ref=e112] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=e113]: ">"
+          - listitem:
+            - link "'python developer'":
+              - /url: https://www.drushim.co.il/jobs/search/python+developer/
+        - generic [ref=e114]:
+          - paragraph [ref=e115]: המשרות החמות שלנו
+          - generic [ref=e117]:
+            - paragraph [ref=e119]: מעוניינים להוסיף כאן משרה משלכם?
+            - link "צרו איתנו קשר!" [ref=e121] [cursor=pointer]:
+              - /url: https://www.drushim.co.il/employers
+              - generic [ref=e122]: צרו איתנו קשר!
+        - generic [ref=e125]:
+          - generic [ref=e126]:
+            - heading "מצאנו 32 משרות שעשויות לעניין אותך" [level=2] [ref=e129]
+            - generic [ref=e130]:
+              - generic [ref=e133]:
+                - generic [ref=e134]:
+                  - generic [ref=e135]:
+                    - generic [ref=e137]:
+                      - heading "Senior Python Backend developer" [level=3] [ref=e139] [cursor=pointer]
+                      - text: 󰅀
+                    - generic [ref=e141]:
+                      - link "פתח משרה בחלון חדש נפתח בכרטיסיה חדשה" [ref=e143] [cursor=pointer]:
+                        - /url: /job/37265672/0be2f379/
+                        - img [ref=e144]
+                      - button [ref=e147] [cursor=pointer]:
+                        - generic [ref=e149]: 
+                      - button "להוספה/ הסרה של משרות שאהבת" [ref=e152] [cursor=pointer]:
+                        - generic [ref=e154]: 
+                  - generic [ref=e155]:
+                    - generic [ref=e156]:
+                      - paragraph:
+                        - link "TALPIOT":
+                          - /url: https://www.drushim.co.il/דרושים-650354-מטריקס-global/
+                    - generic [ref=e160]:
+                      - generic [ref=e163]: פתח תקווה |
+                      - generic [ref=e164]: 5-6 שנים |
+                      - generic [ref=e166]:
+                        - generic [ref=e167]: משרה מלאה
+                        - generic [ref=e168]: ועוד
+                      - generic [ref=e169]: "| לפני 56 דקות"
+                - paragraph [ref=e173] [cursor=pointer]: MATRIX | מטריקס לחברת סייבר גלובאלית מובילה בתחומה דרוש/ה Senior Python Backend Developer הזדמנות מעולה לקחת חלק בפרויקטים חדשניים ולהיות שותפ/ה אמיתי/ת בעשייה טכנולוגית.
+                - generic [ref=e174]:
+                  - generic [ref=e175] [cursor=pointer]: + לצפייה בפרטי המשרה
+                  - generic [ref=e176]:
+                    - generic:  
+                  - button "TAP שלח/י קורות חיים" [ref=e179] [cursor=pointer]:
+                    - generic [ref=e181]:
+                      - img "TAP" [ref=e182]
+                      - text: שלח/י קורות חיים
+              - generic [ref=e185]:
+                - generic [ref=e186]:
+                  - generic [ref=e187]:
+                    - generic [ref=e189]:
+                      - heading "ATE Software Engineer (Python)" [level=3] [ref=e191] [cursor=pointer]
+                      - text: 󰅀
+                    - generic [ref=e193]:
+                      - link "פתח משרה בחלון חדש נפתח בכרטיסיה חדשה" [ref=e195] [cursor=pointer]:
+                        - /url: /job/37131380/61e78f69/
+                        - img [ref=e196]
+                      - button [ref=e199] [cursor=pointer]:
+                        - generic [ref=e201]: 
+                      - button "להוספה/ הסרה של משרות שאהבת" [ref=e204] [cursor=pointer]:
+                        - generic [ref=e206]: 
+                  - generic [ref=e207]:
+                    - generic [ref=e208]:
+                      - paragraph:
+                        - link "CodeValue":
+                          - /url: https://www.drushim.co.il/דרושים-1953469-codevalue/
+                    - generic [ref=e212]:
+                      - generic [ref=e213]: מספר מקומות |
+                      - generic [ref=e214]: 5-6 שנים |
+                      - generic [ref=e217]: משרה מלאה
+                      - generic [ref=e218]: "| לפני 2 שעות"
+                - paragraph [ref=e222] [cursor=pointer]: CodeValue is looking for an ATE Software Engineer to join our team. In this role, you will develop and maintain software for Automatic Test Equipment systems used in advanced electronic...
+                - generic [ref=e223]:
+                  - generic [ref=e224] [cursor=pointer]: + לצפייה בפרטי המשרה
+                  - generic [ref=e225]:
+                    - generic:  
+                  - button "TAP שלח/י קורות חיים" [ref=e228] [cursor=pointer]:
+                    - generic [ref=e230]:
+                      - img "TAP" [ref=e231]
+                      - text: שלח/י קורות חיים
+              - generic [ref=e234]:
+                - generic [ref=e235]:
+                  - generic [ref=e236]:
+                    - generic [ref=e238]:
+                      - heading "מפתח/ת אוטומציה Python" [level=3] [ref=e240] [cursor=pointer]
+                      - text: 󰅀
+                    - generic [ref=e242]:
+                      - link "פתח משרה בחלון חדש נפתח בכרטיסיה חדשה" [ref=e244] [cursor=pointer]:
+                        - /url: /job/37042308/cfc77838/
+                        - img [ref=e245]
+                      - button [ref=e248] [cursor=pointer]:
+                        - generic [ref=e250]: 
+                      - button "להוספה/ הסרה של משרות שאהבת" [ref=e253] [cursor=pointer]:
+                        - generic [ref=e255]: 
+                  - generic [ref=e256]:
+                    - generic [ref=e257]:
+                      - paragraph:
+                        - link "TALPIOT":
+                          - /url: https://www.drushim.co.il/דרושים-650354-מטריקס-global/
+                    - generic [ref=e261]:
+                      - generic [ref=e264]: אור יהודה |
+                      - generic [ref=e265]: 1-2 שנים |
+                      - generic [ref=e268]: היברידי
+                      - generic [ref=e269]: "| לפני 19 שעות"
+                - paragraph [ref=e273] [cursor=pointer]: לחברת הייטק גלובאלית מובילה בתחומה דרוש/ה מפתח/אוטומציה למשרה מעניינת ומאתגרת . עבודה היברידית .
+                - generic [ref=e274]:
+                  - generic [ref=e275] [cursor=pointer]: + לצפייה בפרטי המשרה
+                  - generic [ref=e276]:
+                    - generic:  
+                  - button "TAP שלח/י קורות חיים" [ref=e279] [cursor=pointer]:
+                    - generic [ref=e281]:
+                      - img "TAP" [ref=e282]
+                      - text: שלח/י קורות חיים
+              - generic [ref=e285]:
+                - generic [ref=e286]:
+                  - generic [ref=e287]:
+                    - generic [ref=e289]:
+                      - heading "Python Automation Developer" [level=3] [ref=e291] [cursor=pointer]
+                      - text: 󰅀
+                    - generic [ref=e293]:
+                      - link "פתח משרה בחלון חדש נפתח בכרטיסיה חדשה" [ref=e295] [cursor=pointer]:
+                        - /url: /job/37274944/f4715af8/
+                        - img [ref=e296]
+                      - button [ref=e299] [cursor=pointer]:
+                        - generic [ref=e301]: 
+                      - button "להוספה/ הסרה של משרות שאהבת" [ref=e304] [cursor=pointer]:
+                        - generic [ref=e306]: 
+                  - generic [ref=e307]:
+                    - generic [ref=e308]:
+                      - paragraph:
+                        - link "Ness":
+                          - /url: https://www.drushim.co.il/דרושים-3989-ness-technologies/
+                    - generic [ref=e312]:
+                      - generic [ref=e315]: הרצליה |
+                      - generic [ref=e316]: 3-4 שנים |
+                      - generic [ref=e319]: משרה מלאה
+                      - generic [ref=e320]: "| 07/06/2026"
+                - paragraph [ref=e324] [cursor=pointer]: ל-NESS FORCE, פעילות המגזר הבטחוני, דרוש/ה מפתח/ת אוטומציה. התפקיד כולל פיתוח אוטומציה ותשתיות על גבי מערכות מורכבות, בטכנולוגיות מתקדמות ביותר.פיתוח אוטומציה למערכות בפלטפורמות מגוונו...
+                - generic [ref=e325]:
+                  - generic [ref=e326] [cursor=pointer]: + לצפייה בפרטי המשרה
+                  - generic [ref=e327]:
+                    - generic:  
+                  - button "TAP שלח/י קורות חיים" [ref=e330] [cursor=pointer]:
+                    - generic [ref=e332]:
+                      - img "TAP" [ref=e333]
+                      - text: שלח/י קורות חיים
+              - generic [ref=e336]:
+                - generic [ref=e337]:
+                  - generic [ref=e338]:
+                    - generic [ref=e340]:
+                      - heading "מפתח/ת Python & DevOps לחברה מובילה בצפון" [level=3] [ref=e342] [cursor=pointer]
+                      - text: 󰅀
+                    - generic [ref=e344]:
+                      - link "פתח משרה בחלון חדש נפתח בכרטיסיה חדשה" [ref=e346] [cursor=pointer]:
+                        - /url: /job/37286401/f04ccf2a/
+                        - img [ref=e347]
+                      - button [ref=e350] [cursor=pointer]:
+                        - generic [ref=e352]: 
+                      - button "להוספה/ הסרה של משרות שאהבת" [ref=e355] [cursor=pointer]:
+                        - generic [ref=e357]: 
+                  - generic [ref=e358]:
+                    - generic [ref=e359]:
+                      - paragraph:
+                        - link "Unitask":
+                          - /url: https://www.drushim.co.il/דרושים-15256-unitask/
+                    - generic [ref=e363]:
+                      - generic [ref=e366]: חיפה |
+                      - generic [ref=e367]: 3-4 שנים |
+                      - generic [ref=e369]:
+                        - generic [ref=e370]: משרה מלאה
+                        - generic [ref=e371]: ועוד
+                      - generic [ref=e372]: "| 10/06/2026"
+                - paragraph [ref=e376] [cursor=pointer]: לחברה טכנולוגית מובילה דרוש/ה מפתח/ת Python & DevOps לתפקיד משמעותי המשלב פיתוח תוכנה, הקמת תשתיות DevOps ועבודה מול צוותי הנדסה מגוונים. מדובר בתפקיד ייחודי הנמצא על התפר שבין עולמו...
+                - generic [ref=e377]:
+                  - generic [ref=e378] [cursor=pointer]: + לצפייה בפרטי המשרה
+                  - generic [ref=e379]:
+                    - generic:  
+                  - button "TAP שלח/י קורות חיים" [ref=e382] [cursor=pointer]:
+                    - generic [ref=e384]:
+                      - img "TAP" [ref=e385]
+                      - text: שלח/י קורות חיים
+              - generic [ref=e388]:
+                - generic [ref=e389]:
+                  - generic [ref=e390]:
+                    - generic [ref=e392]:
+                      - heading "מפתח/ת Full Stack Java/ Python" [level=3] [ref=e394] [cursor=pointer]
+                      - text: 󰅀
+                    - generic [ref=e396]:
+                      - link "פתח משרה בחלון חדש נפתח בכרטיסיה חדשה" [ref=e398] [cursor=pointer]:
+                        - /url: /job/37084868/7f606e08/
+                        - img [ref=e399]
+                      - button [ref=e402] [cursor=pointer]:
+                        - generic [ref=e404]: 
+                      - button "להוספה/ הסרה של משרות שאהבת" [ref=e407] [cursor=pointer]:
+                        - generic [ref=e409]: 
+                  - generic [ref=e410]:
+                    - generic [ref=e411]:
+                      - paragraph:
+                        - link "עידור מערכות":
+                          - /url: https://www.drushim.co.il/דרושים-5578-עידור-מערכות/
+                    - generic [ref=e415]:
+                      - generic [ref=e416]: מספר מקומות |
+                      - generic [ref=e417]: 1-2 שנים |
+                      - generic [ref=e420]: משרה מלאה
+                      - generic [ref=e421]: "| 07/06/2026"
+                - paragraph [ref=e425] [cursor=pointer]: תיאור התפקיד אנו מחפשים מפתח/ת Full Stack מנוסה עם מומחיות עמוקה בעבודה עם כלי בינה מלאכותית לפיתוח. המועמד/ת האידיאלי/ת משלב/ת יסודות הנדסיים חזקים עם יכולת מוכחת למנף כלי AI בצורה אפ...
+                - generic [ref=e426]:
+                  - generic [ref=e427] [cursor=pointer]: + לצפייה בפרטי המשרה
+                  - generic [ref=e428]:
+                    - generic:  
+                  - button "TAP שלח/י קורות חיים" [ref=e431] [cursor=pointer]:
+                    - generic [ref=e433]:
+                      - img "TAP" [ref=e434]
+                      - text: שלח/י קורות חיים
+              - generic [ref=e437]:
+                - generic [ref=e438]:
+                  - generic [ref=e439]:
+                    - generic [ref=e441]:
+                      - heading "Senior Software Engineer (Python)" [level=3] [ref=e443] [cursor=pointer]
+                      - text: 󰅀
+                    - generic [ref=e445]:
+                      - link "פתח משרה בחלון חדש נפתח בכרטיסיה חדשה" [ref=e447] [cursor=pointer]:
+                        - /url: /job/37088820/8ffeaddc/
+                        - img [ref=e448]
+                      - button [ref=e451] [cursor=pointer]:
+                        - generic [ref=e453]: 
+                      - button "להוספה/ הסרה של משרות שאהבת" [ref=e456] [cursor=pointer]:
+                        - generic [ref=e458]: 
+                  - generic [ref=e459]:
+                    - generic [ref=e460]:
+                      - paragraph: HighTech Company
+                    - generic [ref=e464]:
+                      - generic [ref=e467]: רעננה |
+                      - generic [ref=e468]: 7 שנים ומעלה |
+                      - generic [ref=e471]: משרה מלאה
+                      - generic [ref=e472]: "| 08/06/2026"
+                - paragraph [ref=e476] [cursor=pointer]: "Advantages: Experience with infrastructure automation and IaC (Infrastructure as Code) Experience with relational databases (PostgreSQL, MySQL, or similar) Experience with workflow e..."
+                - generic [ref=e477]:
+                  - generic [ref=e478] [cursor=pointer]: + לצפייה בפרטי המשרה
+                  - generic [ref=e479]:
+                    - generic:  
+                  - button "TAP שלח/י קורות חיים" [ref=e482] [cursor=pointer]:
+                    - generic [ref=e484]:
+                      - img "TAP" [ref=e485]
+                      - text: שלח/י קורות חיים
+              - generic [ref=e488]:
+                - generic [ref=e489]:
+                  - generic [ref=e490]:
+                    - generic [ref=e492]:
+                      - heading "Senior Software Engineer (Python)" [level=3] [ref=e494] [cursor=pointer]
+                      - text: 󰅀
+                    - generic [ref=e496]:
+                      - link "פתח משרה בחלון חדש נפתח בכרטיסיה חדשה" [ref=e498] [cursor=pointer]:
+                        - /url: /job/37088782/9bbcadd3/
+                        - img [ref=e499]
+                      - button [ref=e502] [cursor=pointer]:
+                        - generic [ref=e504]: 
+                      - button "להוספה/ הסרה של משרות שאהבת" [ref=e507] [cursor=pointer]:
+                        - generic [ref=e509]: 
+                  - generic [ref=e510]:
+                    - generic [ref=e511]:
+                      - paragraph: HighTech Company
+                    - generic [ref=e515]:
+                      - generic [ref=e518]: רעננה |
+                      - generic [ref=e519]: 7 שנים ומעלה |
+                      - generic [ref=e522]: משרה מלאה
+                      - generic [ref=e523]: "| 08/06/2026"
+                - paragraph [ref=e527] [cursor=pointer]: "Advantages: Experience with infrastructure automation and IaC (Infrastructure as Code) Experience with relational databases (PostgreSQL, MySQL, or similar) Experience with workflow e..."
+                - generic [ref=e528]:
+                  - generic [ref=e529] [cursor=pointer]: + לצפייה בפרטי המשרה
+                  - generic [ref=e530]:
+                    - generic:  
+                  - button "TAP שלח/י קורות חיים" [ref=e533] [cursor=pointer]:
+                    - generic [ref=e535]:
+                      - img "TAP" [ref=e536]
+                      - text: שלח/י קורות חיים
+              - generic [ref=e539]:
+                - generic [ref=e540]:
+                  - generic [ref=e541]:
+                    - generic [ref=e543]:
+                      - heading "מפתח/ת AI (Python+React)" [level=3] [ref=e545] [cursor=pointer]
+                      - text: 󰅀
+                    - generic [ref=e547]:
+                      - link "פתח משרה בחלון חדש נפתח בכרטיסיה חדשה" [ref=e549] [cursor=pointer]:
+                        - /url: /job/37020990/1826e474/
+                        - img [ref=e550]
+                      - button [ref=e553] [cursor=pointer]:
+                        - generic [ref=e555]: 
+                      - button "להוספה/ הסרה של משרות שאהבת" [ref=e558] [cursor=pointer]:
+                        - generic [ref=e560]: 
+                  - generic [ref=e561]:
+                    - generic [ref=e562]:
+                      - paragraph: דיסקרטי
+                    - generic [ref=e566]:
+                      - generic [ref=e569]: רמת גן |
+                      - generic [ref=e570]: 5-6 שנים |
+                      - generic [ref=e572]:
+                        - generic [ref=e573]: משרה מלאה
+                        - generic [ref=e574]: ועוד
+                      - generic [ref=e575]: "| 01/06/2026"
+                - paragraph [ref=e579] [cursor=pointer]: לחברה מובילה ויציבה דרוש/ה מפתח/ת Full Stack AI היברידיות ושעות עבודה גמישות.
+                - generic [ref=e580]:
+                  - generic [ref=e581] [cursor=pointer]: + לצפייה בפרטי המשרה
+                  - generic [ref=e582]:
+                    - generic:  
+                  - button "TAP שלח/י קורות חיים" [ref=e585] [cursor=pointer]:
+                    - generic [ref=e587]:
+                      - img "TAP" [ref=e588]
+                      - text: שלח/י קורות חיים
+              - generic [ref=e591]:
+                - generic [ref=e592]:
+                  - generic [ref=e593]:
+                    - generic [ref=e595]:
+                      - heading "Senior Data Engineer/ הפונקציה הראשונה בחברה" [level=3] [ref=e597] [cursor=pointer]
+                      - text: 󰅀
+                    - generic [ref=e599]:
+                      - link "פתח משרה בחלון חדש נפתח בכרטיסיה חדשה" [ref=e601] [cursor=pointer]:
+                        - /url: /job/37176828/fb095d40/
+                        - img [ref=e602]
+                      - button [ref=e605] [cursor=pointer]:
+                        - generic [ref=e607]: 
+                      - button "להוספה/ הסרה של משרות שאהבת" [ref=e610] [cursor=pointer]:
+                        - generic [ref=e612]: 
+                  - generic [ref=e613]:
+                    - generic [ref=e614]:
+                      - paragraph:
+                        - link "אביבית דבוש השמה":
+                          - /url: https://www.drushim.co.il/דרושים-1300154-אביבית-שירותי-השמה/
+                    - generic [ref=e618]:
+                      - generic [ref=e619]: מספר מקומות |
+                      - generic [ref=e620]: 5-6 שנים |
+                      - generic [ref=e623]: משרה מלאה
+                      - generic [ref=e624]: "| 10/06/2026"
+                - paragraph [ref=e628] [cursor=pointer]: Senior Data Engineer - הפונקציה ראשונה בחברה BSc/BA in Computer Science, Engineering, or a related field. At least 5 years of experience with designing and building data pipelines, an...
+                - generic [ref=e629]:
+                  - generic [ref=e630] [cursor=pointer]: + לצפייה בפרטי המשרה
+                  - generic [ref=e631]:
+                    - generic:  
+                  - button "TAP שלח/י קורות חיים" [ref=e634] [cursor=pointer]:
+                    - generic [ref=e636]:
+                      - img "TAP" [ref=e637]
+                      - text: שלח/י קורות חיים
+            - generic [ref=e638]:
+              - heading "משרות נוספות מומלצות עבורך" [level=4] [ref=e639]
+              - paragraph [ref=e640]: לפי החיפושים הקודמים שלך וחיפושים דומים של מועמדים אחרים
+            - generic [ref=e643]:
+              - generic [ref=e644]:
+                - generic [ref=e645]:
+                  - generic [ref=e647]:
+                    - heading "מפתח/ת אוטומציה" [level=3] [ref=e649] [cursor=pointer]
+                    - text: 󰅀
+                  - generic [ref=e651]:
+                    - link "פתח משרה בחלון חדש נפתח בכרטיסיה חדשה" [ref=e653] [cursor=pointer]:
+                      - /url: /job/37243708/4a827282/
+                      - img [ref=e654]
+                    - button [ref=e657] [cursor=pointer]:
+                      - generic [ref=e659]: 
+                    - button "להוספה/ הסרה של משרות שאהבת" [ref=e662] [cursor=pointer]:
+                      - generic [ref=e664]: 
+                - generic [ref=e665]:
+                  - generic [ref=e666]:
+                    - paragraph:
+                      - link "Matrix R&D Services":
+                        - /url: https://www.drushim.co.il/דרושים-3795424-סטאריט/
+                  - generic [ref=e670]:
+                    - generic [ref=e673]: תל אביב |
+                    - generic [ref=e674]: 7 שנים ומעלה |
+                    - generic [ref=e677]: משרה מלאה
+                    - generic [ref=e678]: "| לפני 18 שעות"
+              - paragraph [ref=e682] [cursor=pointer]: דרוש/ה מפתח/ת אוטומציה לארגון ביטחוני מוביל מחפש/ת את האתגר הבא בעולם האוטומציה? הצטרף/י לצוות מקצועי ומשפיע בארגון ביטחוני גדול, ותהיה/י חלק מפיתוח והובלת תהליכי בדיקות מתקדמים במער...
+              - generic [ref=e683]:
+                - generic [ref=e684] [cursor=pointer]: + לצפייה בפרטי המשרה
+                - generic [ref=e685]:
+                  - generic:  
+                - button "TAP שלח/י קורות חיים" [ref=e688] [cursor=pointer]:
+                  - generic [ref=e690]:
+                    - img "TAP" [ref=e691]
+                    - text: שלח/י קורות חיים
+            - generic [ref=e694]:
+              - generic [ref=e695]:
+                - generic [ref=e696]:
+                  - generic [ref=e698]:
+                    - heading "לארגון מוביל דרוש/ה AI SDLC Enablement Engineer" [level=3] [ref=e700] [cursor=pointer]
+                    - text: 󰅀
+                  - generic [ref=e702]:
+                    - link "פתח משרה בחלון חדש נפתח בכרטיסיה חדשה" [ref=e704] [cursor=pointer]:
+                      - /url: /job/37207722/875c14cc/
+                      - img [ref=e705]
+                    - button [ref=e708] [cursor=pointer]:
+                      - generic [ref=e710]: 
+                    - button "להוספה/ הסרה של משרות שאהבת" [ref=e713] [cursor=pointer]:
+                      - generic [ref=e715]: 
+                - generic [ref=e716]:
+                  - generic [ref=e717]:
+                    - paragraph:
+                      - link "קבוצת Aman":
+                        - /url: https://www.drushim.co.il/דרושים-23333-קבוצת-אמן/
+                  - generic [ref=e721]:
+                    - generic [ref=e724]: רמת גן |
+                    - generic [ref=e725]: 3-4 שנים |
+                    - generic [ref=e727]:
+                      - generic [ref=e728]: משרה מלאה
+                      - generic [ref=e729]: ועוד
+                    - generic [ref=e730]: "| 31/05/2026"
+              - paragraph [ref=e734] [cursor=pointer]: אנו מחפשים מומחי AI מנוסים וחזקים טכנולוגית לשיפור מחזור החיים של פיתוח תוכנה (SDLC) באמצעות AI. התפקיד משלב עבודה צמודה עם צוותי הפיתוח והבדיקות, פיתוח פתרונות מבוססי AI, כתיבת נהלים ו...
+              - generic [ref=e735]:
+                - generic [ref=e736] [cursor=pointer]: + לצפייה בפרטי המשרה
+                - generic [ref=e737]:
+                  - generic:  
+                - button "TAP שלח/י קורות חיים" [ref=e740] [cursor=pointer]:
+                  - generic [ref=e742]:
+                    - img "TAP" [ref=e743]
+                    - text: שלח/י קורות חיים
+            - generic [ref=e746]:
+              - generic [ref=e747]:
+                - generic [ref=e748]:
+                  - generic [ref=e750]:
+                    - heading "מפתח/ת אוטומציה" [level=3] [ref=e752] [cursor=pointer]
+                    - text: 󰅀
+                  - generic [ref=e754]:
+                    - link "פתח משרה בחלון חדש נפתח בכרטיסיה חדשה" [ref=e756] [cursor=pointer]:
+                      - /url: /job/37243499/bbec9a9d/
+                      - img [ref=e757]
+                    - button [ref=e760] [cursor=pointer]:
+                      - generic [ref=e762]: 
+                    - button "להוספה/ הסרה של משרות שאהבת" [ref=e765] [cursor=pointer]:
+                      - generic [ref=e767]: 
+                - generic [ref=e768]:
+                  - generic [ref=e769]:
+                    - paragraph:
+                      - link "Matrix R&D Services":
+                        - /url: https://www.drushim.co.il/דרושים-3795424-סטאריט/
+                  - generic [ref=e773]:
+                    - generic [ref=e776]: תל אביב |
+                    - generic [ref=e777]: 3-4 שנים |
+                    - generic [ref=e780]: משרה מלאה
+                    - generic [ref=e781]: "| לפני 18 שעות"
+              - paragraph [ref=e785] [cursor=pointer]: דרוש/ה מפתח/ת אוטומציה לארגון ביטחוני מוביל מחפש/ת את האתגר הבא בעולם האוטומציה? הצטרף/י לצוות מקצועי ומשפיע בארגון ביטחוני גדול, ותהיה/י חלק מפיתוח והובלת תהליכי בדיקות מתקדמים במערכ...
+              - generic [ref=e786]:
+                - generic [ref=e787] [cursor=pointer]: + לצפייה בפרטי המשרה
+                - generic [ref=e788]:
+                  - generic:  
+                - button "TAP שלח/י קורות חיים" [ref=e791] [cursor=pointer]:
+                  - generic [ref=e793]:
+                    - img "TAP" [ref=e794]
+                    - text: שלח/י קורות חיים
+            - generic [ref=e797]:
+              - generic [ref=e798]:
+                - generic [ref=e799]:
+                  - generic [ref=e801]:
+                    - heading "Infra Automation Developer" [level=3] [ref=e803] [cursor=pointer]
+                    - text: 󰅀
+                  - generic [ref=e805]:
+                    - link "פתח משרה בחלון חדש נפתח בכרטיסיה חדשה" [ref=e807] [cursor=pointer]:
+                      - /url: /job/37225981/54e81191/
+                      - img [ref=e808]
+                    - button [ref=e811] [cursor=pointer]:
+                      - generic [ref=e813]: 
+                    - button "להוספה/ הסרה של משרות שאהבת" [ref=e816] [cursor=pointer]:
+                      - generic [ref=e818]: 
+                - generic [ref=e819]:
+                  - generic [ref=e820]:
+                    - paragraph: HighTech Company
+                  - generic [ref=e824]:
+                    - generic [ref=e827]: פתח תקווה |
+                    - generic [ref=e828]: 5-6 שנים |
+                    - generic [ref=e831]: משרה מלאה
+                    - generic [ref=e832]: "| 01/06/2026"
+              - paragraph [ref=e836] [cursor=pointer]: •; Develop, maintain, and improve UI and API automation frameworks in a CI/CD environment. • Design, develop, and maintain internal automation tools, services, and portals. • S...
+              - generic [ref=e837]:
+                - generic [ref=e838] [cursor=pointer]: + לצפייה בפרטי המשרה
+                - generic [ref=e839]:
+                  - generic:  
+                - button "TAP שלח/י קורות חיים" [ref=e842] [cursor=pointer]:
+                  - generic [ref=e844]:
+                    - img "TAP" [ref=e845]
+                    - text: שלח/י קורות חיים
+            - generic [ref=e848]:
+              - generic [ref=e849]:
+                - generic [ref=e850]:
+                  - generic [ref=e852]:
+                    - heading "מפתח/ת אפליקציות" [level=3] [ref=e854] [cursor=pointer]
+                    - text: 󰅀
+                  - generic [ref=e856]:
+                    - link "פתח משרה בחלון חדש נפתח בכרטיסיה חדשה" [ref=e858] [cursor=pointer]:
+                      - /url: /job/37134686/90faf10e/
+                      - img [ref=e859]
+                    - button [ref=e862] [cursor=pointer]:
+                      - generic [ref=e864]: 
+                    - button "להוספה/ הסרה של משרות שאהבת" [ref=e867] [cursor=pointer]:
+                      - generic [ref=e869]: 
+                - generic [ref=e870]:
+                  - generic [ref=e871]:
+                    - paragraph: תלתן
+                  - generic [ref=e875]:
+                    - generic [ref=e878]: פתח תקווה |
+                    - generic [ref=e879]: 3-4 שנים |
+                    - generic [ref=e882]: משרה מלאה
+                    - generic [ref=e883]: "| לפני 4 שעות"
+              - paragraph [ref=e887] [cursor=pointer]: לחברה המתמחה בפיתוח ואספקה של מוצרים ויישומים עתירי ידע דרוש מפתח נלהב המעוניין להתפתח, ליזום, לחדש בעל כישורי עבודת צוות. העבודה כוללת תכנון ופיתוח מערכות מקצה לקצה בתחום ניתוח מודיע...
+              - generic [ref=e888]:
+                - generic [ref=e889] [cursor=pointer]: + לצפייה בפרטי המשרה
+                - generic [ref=e890]:
+                  - generic:  
+                - button "TAP שלח/י קורות חיים" [ref=e893] [cursor=pointer]:
+                  - generic [ref=e895]:
+                    - img "TAP" [ref=e896]
+                    - text: שלח/י קורות חיים
+            - generic [ref=e899]:
+              - generic [ref=e900]:
+                - generic [ref=e901]:
+                  - generic [ref=e903]:
+                    - heading "מפתח ++C כולל AI" [level=3] [ref=e905] [cursor=pointer]
+                    - text: 󰅀
+                  - generic [ref=e907]:
+                    - link "פתח משרה בחלון חדש נפתח בכרטיסיה חדשה" [ref=e909] [cursor=pointer]:
+                      - /url: /job/37266565/2024d111/
+                      - img [ref=e910]
+                    - button [ref=e913] [cursor=pointer]:
+                      - generic [ref=e915]: 
+                    - button "להוספה/ הסרה של משרות שאהבת" [ref=e918] [cursor=pointer]:
+                      - generic [ref=e920]: 
+                - generic [ref=e921]:
+                  - generic [ref=e922]:
+                    - paragraph: "- חסוי -"
+                  - generic [ref=e926]:
+                    - generic [ref=e929]: כפר סבא |
+                    - generic [ref=e930]: 5-6 שנים |
+                    - generic [ref=e932]:
+                      - generic [ref=e933]: משרה מלאה
+                      - generic [ref=e934]: ועוד
+                    - generic [ref=e935]: "| 04/06/2026"
+              - paragraph [ref=e939] [cursor=pointer]: לבית תכנה מפתח/ת עם נסיון ב ++C אפשרות גם לעבודה מרחוק
+              - generic [ref=e940]:
+                - generic [ref=e941] [cursor=pointer]: + לצפייה בפרטי המשרה
+                - generic [ref=e942]:
+                  - generic:  
+                - button "TAP שלח/י קורות חיים" [ref=e945] [cursor=pointer]:
+                  - generic [ref=e947]:
+                    - img "TAP" [ref=e948]
+                    - text: שלח/י קורות חיים
+            - generic [ref=e951]:
+              - generic [ref=e952]:
+                - generic [ref=e953]:
+                  - generic [ref=e955]:
+                    - heading "Software Development Engineer" [level=3] [ref=e957] [cursor=pointer]
+                    - text: 󰅀
+                  - generic [ref=e959]:
+                    - link "פתח משרה בחלון חדש נפתח בכרטיסיה חדשה" [ref=e961] [cursor=pointer]:
+                      - /url: /job/37217887/6f4a9add/
+                      - img [ref=e962]
+                    - button [ref=e965] [cursor=pointer]:
+                      - generic [ref=e967]: 
+                    - button "להוספה/ הסרה של משרות שאהבת" [ref=e970] [cursor=pointer]:
+                      - generic [ref=e972]: 
+                - generic [ref=e973]:
+                  - generic [ref=e974]:
+                    - paragraph:
+                      - link "matrix (בנקאות)":
+                        - /url: https://www.drushim.co.il/דרושים-4002163-ערן/
+                  - generic [ref=e978]:
+                    - generic [ref=e981]: תל אביב |
+                    - generic [ref=e982]: 3-4 שנים |
+                    - generic [ref=e985]: משרה מלאה
+                    - generic [ref=e986]: "| לפני 19 שעות"
+              - paragraph [ref=e990] [cursor=pointer]: "מהות התפקיד: פיתוח Agents חכמים ל-Test Plan, Code Gen, RCA ו-Data פיתוח תהליכי RAG לחיבור ידע עסקי/טכני למודלי LLM פיתוח Workflows מבוססי LangChain / MCP עבודה עם CI/CD ויישום יכול..."
+              - generic [ref=e991]:
+                - generic [ref=e992] [cursor=pointer]: + לצפייה בפרטי המשרה
+                - generic [ref=e993]:
+                  - generic:  
+                - button "TAP שלח/י קורות חיים" [ref=e996] [cursor=pointer]:
+                  - generic [ref=e998]:
+                    - img "TAP" [ref=e999]
+                    - text: שלח/י קורות חיים
+            - generic [ref=e1002]:
+              - generic [ref=e1003]:
+                - generic [ref=e1004]:
+                  - generic [ref=e1006]:
+                    - heading "מפתח/ת אוטומציה" [level=3] [ref=e1008] [cursor=pointer]
+                    - text: 󰅀
+                  - generic [ref=e1010]:
+                    - link "פתח משרה בחלון חדש נפתח בכרטיסיה חדשה" [ref=e1012] [cursor=pointer]:
+                      - /url: /job/37243651/57181f53/
+                      - img [ref=e1013]
+                    - button [ref=e1016] [cursor=pointer]:
+                      - generic [ref=e1018]: 
+                    - button "להוספה/ הסרה של משרות שאהבת" [ref=e1021] [cursor=pointer]:
+                      - generic [ref=e1023]: 
+                - generic [ref=e1024]:
+                  - generic [ref=e1025]:
+                    - paragraph:
+                      - link "Matrix R&D Services":
+                        - /url: https://www.drushim.co.il/דרושים-3795424-סטאריט/
+                  - generic [ref=e1029]:
+                    - generic [ref=e1032]: תל אביב |
+                    - generic [ref=e1033]: 5-6 שנים |
+                    - generic [ref=e1036]: משרה מלאה
+                    - generic [ref=e1037]: "| לפני 18 שעות"
+              - paragraph [ref=e1041] [cursor=pointer]: דרוש/ה מפתח/ת אוטומציה לארגון ביטחוני מוביל מחפש/ת את האתגר הבא בעולם האוטומציה? הצטרף/י לצוות מקצועי ומשפיע בארגון ביטחוני גדול, ותהיה/י חלק מפיתוח והובלת תהליכי בדיקות מתקדמים במערכ...
+              - generic [ref=e1042]:
+                - generic [ref=e1043] [cursor=pointer]: + לצפייה בפרטי המשרה
+                - generic [ref=e1044]:
+                  - generic:  
+                - button "TAP שלח/י קורות חיים" [ref=e1047] [cursor=pointer]:
+                  - generic [ref=e1049]:
+                    - img "TAP" [ref=e1050]
+                    - text: שלח/י קורות חיים
+            - generic [ref=e1053]:
+              - generic [ref=e1054]:
+                - generic [ref=e1055]:
+                  - generic [ref=e1057]:
+                    - heading "Java, Microservices & Technical Leadership" [level=3] [ref=e1059] [cursor=pointer]
+                    - text: 󰅀
+                  - generic [ref=e1061]:
+                    - link "פתח משרה בחלון חדש נפתח בכרטיסיה חדשה" [ref=e1063] [cursor=pointer]:
+                      - /url: /job/37033663/e66a2395/
+                      - img [ref=e1064]
+                    - button [ref=e1067] [cursor=pointer]:
+                      - generic [ref=e1069]: 
+                    - button "להוספה/ הסרה של משרות שאהבת" [ref=e1072] [cursor=pointer]:
+                      - generic [ref=e1074]: 
+                - generic [ref=e1075]:
+                  - generic [ref=e1076]:
+                    - paragraph:
+                      - link "Proceed‏":
+                        - /url: https://www.drushim.co.il/דרושים-255268-פרוסיד/
+                  - generic [ref=e1080]:
+                    - generic [ref=e1083]: תל אביב |
+                    - generic [ref=e1084]: 3-4 שנים |
+                    - generic [ref=e1086]:
+                      - generic [ref=e1087]: משרה מלאה
+                      - generic [ref=e1088]: ועוד
+                    - generic [ref=e1089]: "| לפני 4 שעות"
+              - paragraph [ref=e1093] [cursor=pointer]: • הובלה וניהול מקצועי של צ'פטר Backend • ליווי, חניכה והעצמה מקצועית של מפתחים • תכנון ופיתוח שירותי Backend מבוססי Microservices • עבודה עם Java, Spring Boot, RESTful APIs, Kafka, G...
+              - generic [ref=e1094]:
+                - generic [ref=e1095] [cursor=pointer]: + לצפייה בפרטי המשרה
+                - generic [ref=e1096]:
+                  - generic:  
+                - button "TAP שלח/י קורות חיים" [ref=e1099] [cursor=pointer]:
+                  - generic [ref=e1101]:
+                    - img "TAP" [ref=e1102]
+                    - text: שלח/י קורות חיים
+            - generic [ref=e1105]:
+              - generic [ref=e1106]:
+                - generic [ref=e1107]:
+                  - generic [ref=e1109]:
+                    - heading "Senior Backend Engineer" [level=3] [ref=e1111] [cursor=pointer]
+                    - text: 󰅀
+                  - generic [ref=e1113]:
+                    - link "פתח משרה בחלון חדש נפתח בכרטיסיה חדשה" [ref=e1115] [cursor=pointer]:
+                      - /url: /job/37088763/f9f6fdc5/
+                      - img [ref=e1116]
+                    - button [ref=e1119] [cursor=pointer]:
+                      - generic [ref=e1121]: 
+                    - button "להוספה/ הסרה של משרות שאהבת" [ref=e1124] [cursor=pointer]:
+                      - generic [ref=e1126]: 
+                - generic [ref=e1127]:
+                  - generic [ref=e1128]:
+                    - paragraph: HighTech Company
+                  - generic [ref=e1132]:
+                    - generic [ref=e1133]: מספר מקומות |
+                    - generic [ref=e1134]: 5-6 שנים |
+                    - generic [ref=e1137]: משרה מלאה
+                    - generic [ref=e1138]: "| 08/06/2026"
+              - paragraph [ref=e1142] [cursor=pointer]: Lead hands-on development of complex features and components in our Big Data pipelines from concept to deployment • Serve as the go-to technical expert and problem solver for the team ...
+              - generic [ref=e1143]:
+                - generic [ref=e1144] [cursor=pointer]: + לצפייה בפרטי המשרה
+                - generic [ref=e1145]:
+                  - generic:  
+                - button "TAP שלח/י קורות חיים" [ref=e1148] [cursor=pointer]:
+                  - generic [ref=e1150]:
+                    - img "TAP" [ref=e1151]
+                    - text: שלח/י קורות חיים
+            - generic [ref=e1153]:
+              - heading "הרחבנו את החיפוש שלך לתוצאות נוספות:" [level=4] [ref=e1154]
+              - generic [ref=e1157]:
+                - generic [ref=e1158]:
+                  - generic [ref=e1159]:
+                    - generic [ref=e1161]:
+                      - heading "BI Developer" [level=3] [ref=e1163] [cursor=pointer]
+                      - text: 󰅀
+                    - generic [ref=e1165]:
+                      - link "פתח משרה בחלון חדש נפתח בכרטיסיה חדשה" [ref=e1167] [cursor=pointer]:
+                        - /url: /job/37337188/97c6af30/
+                        - img [ref=e1168]
+                      - button [ref=e1171] [cursor=pointer]:
+                        - generic [ref=e1173]: 
+                      - button "להוספה/ הסרה של משרות שאהבת" [ref=e1176] [cursor=pointer]:
+                        - generic [ref=e1178]: 
+                  - generic [ref=e1179]:
+                    - generic [ref=e1180]:
+                      - paragraph:
+                        - link "בינת סמך.":
+                          - /url: https://www.drushim.co.il/דרושים-2444923-בינת-סמך/
+                    - generic [ref=e1184]:
+                      - generic [ref=e1187]: ירושלים |
+                      - generic [ref=e1188]: ללא נסיון |
+                      - generic [ref=e1191]: משרה מלאה
+                      - generic [ref=e1192]: "| לפני 1 שעות"
+                - paragraph [ref=e1196] [cursor=pointer]: "למשרד הבריאות בירושלים דרוש/ה BI Developer עם התמחות ב-AI תיאור התפקיד: • פיתוח ותחזוקת תהליכי ETL ו-Data Pipelines בסביבות Data Warehouse ו-Data Lake • בניית דוחות BI ודשבורדים..."
+                - generic [ref=e1197]:
+                  - generic [ref=e1198] [cursor=pointer]: + לצפייה בפרטי המשרה
+                  - generic [ref=e1199]:
+                    - generic:  
+                  - button "TAP שלח/י קורות חיים" [ref=e1202] [cursor=pointer]:
+                    - generic [ref=e1204]:
+                      - img "TAP" [ref=e1205]
+                      - text: שלח/י קורות חיים
+              - generic [ref=e1208]:
+                - generic [ref=e1209]:
+                  - generic [ref=e1210]:
+                    - generic [ref=e1212]:
+                      - heading "Senior Full Stack Developer" [level=3] [ref=e1214] [cursor=pointer]
+                      - text: 󰅀
+                    - generic [ref=e1216]:
+                      - link "פתח משרה בחלון חדש נפתח בכרטיסיה חדשה" [ref=e1218] [cursor=pointer]:
+                        - /url: /job/37131513/c83aef45/
+                        - img [ref=e1219]
+                      - button [ref=e1222] [cursor=pointer]:
+                        - generic [ref=e1224]: 
+                      - button "להוספה/ הסרה של משרות שאהבת" [ref=e1227] [cursor=pointer]:
+                        - generic [ref=e1229]: 
+                  - generic [ref=e1230]:
+                    - generic [ref=e1231]:
+                      - paragraph:
+                        - link "CodeValue":
+                          - /url: https://www.drushim.co.il/דרושים-1953469-codevalue/
+                    - generic [ref=e1235]:
+                      - generic [ref=e1238]: תל אביב |
+                      - generic [ref=e1239]: 5-6 שנים |
+                      - generic [ref=e1242]: משרה מלאה
+                      - generic [ref=e1243]: "| לפני 2 שעות"
+                - paragraph [ref=e1247] [cursor=pointer]: CodeValue is looking for a highly motivated Full Stack Engineer to join our core engineering team and help us shape and build innovative products end-to-end. As part of a lean and ag...
+                - generic [ref=e1248]:
+                  - generic [ref=e1249] [cursor=pointer]: + לצפייה בפרטי המשרה
+                  - generic [ref=e1250]:
+                    - generic:  
+                  - button "TAP שלח/י קורות חיים" [ref=e1253] [cursor=pointer]:
+                    - generic [ref=e1255]:
+                      - img "TAP" [ref=e1256]
+                      - text: שלח/י קורות חיים
+              - generic [ref=e1259]:
+                - generic [ref=e1260]:
+                  - generic [ref=e1261]:
+                    - generic [ref=e1263]:
+                      - heading "Senior Full-Stack Developer (Infra & Integration)" [level=3] [ref=e1265] [cursor=pointer]
+                      - text: 󰅀
+                    - generic [ref=e1267]:
+                      - link "פתח משרה בחלון חדש נפתח בכרטיסיה חדשה" [ref=e1269] [cursor=pointer]:
+                        - /url: /job/37250282/f77e442d/
+                        - img [ref=e1270]
+                      - button [ref=e1273] [cursor=pointer]:
+                        - generic [ref=e1275]: 
+                      - button "להוספה/ הסרה של משרות שאהבת" [ref=e1278] [cursor=pointer]:
+                        - generic [ref=e1280]: 
+                  - generic [ref=e1281]:
+                    - generic [ref=e1282]:
+                      - paragraph: DeePathology
+                    - generic [ref=e1286]:
+                      - generic [ref=e1289]: געש |
+                      - generic [ref=e1290]: 5-6 שנים |
+                      - generic [ref=e1292]:
+                        - generic [ref=e1293]: משרה מלאה
+                        - generic [ref=e1294]: ועוד
+                      - generic [ref=e1295]: "| לפני 49 דקות"
+                - paragraph [ref=e1299] [cursor=pointer]: "על החברה והפרויקט: דיפתולוג'י היא חברה טכנולוגית המובילה פיתוח בתחום הפתולוגיה החישובית. אנחנו מחפשים מפתח/ת Full-Stack בכיר/ה, מתודי/ת ובעל/ת תשוקה לארכיטקטורה חזקה ויציבה, לפרויקט ..."
+                - generic [ref=e1300]:
+                  - generic [ref=e1301] [cursor=pointer]: + לצפייה בפרטי המשרה
+                  - generic [ref=e1302]:
+                    - generic:  
+                  - button "TAP שלח/י קורות חיים" [ref=e1305] [cursor=pointer]:
+                    - generic [ref=e1307]:
+                      - img "TAP" [ref=e1308]
+                      - text: שלח/י קורות חיים
+              - generic [ref=e1311]:
+                - generic [ref=e1312]:
+                  - generic [ref=e1313]:
+                    - generic [ref=e1315]:
+                      - heading "Full Stack Next.js Developer" [level=3] [ref=e1317] [cursor=pointer]
+                      - text: 󰅀
+                    - generic [ref=e1319]:
+                      - link "פתח משרה בחלון חדש נפתח בכרטיסיה חדשה" [ref=e1321] [cursor=pointer]:
+                        - /url: /job/37244069/58c1f2ed/
+                        - img [ref=e1322]
+                      - button [ref=e1325] [cursor=pointer]:
+                        - generic [ref=e1327]: 
+                      - button "להוספה/ הסרה של משרות שאהבת" [ref=e1330] [cursor=pointer]:
+                        - generic [ref=e1332]: 
+                  - generic [ref=e1333]:
+                    - generic [ref=e1334]:
+                      - paragraph:
+                        - link "ברידגי'פיי":
+                          - /url: https://www.drushim.co.il/דרושים-4233564-ברידגיפיי/
+                    - generic [ref=e1338]:
+                      - generic [ref=e1341]: תל אביב |
+                      - generic [ref=e1342]: 3-4 שנים |
+                      - generic [ref=e1344]:
+                        - generic [ref=e1345]: משרה מלאה
+                        - generic [ref=e1346]: ועוד
+                      - generic [ref=e1347]: "| לפני 3 שעות"
+                - paragraph [ref=e1351] [cursor=pointer]: You learned to code the hard way, before AI could do it for you. Now you run coding agents like Claude Code as a force multiplier and ship at a pace that used to take a whole team. You ...
+                - generic [ref=e1352]:
+                  - generic [ref=e1353] [cursor=pointer]: + לצפייה בפרטי המשרה
+                  - generic [ref=e1354]:
+                    - generic:  
+                  - button "TAP שלח/י קורות חיים" [ref=e1357] [cursor=pointer]:
+                    - generic [ref=e1359]:
+                      - img "TAP" [ref=e1360]
+                      - text: שלח/י קורות חיים
+              - generic [ref=e1363]:
+                - generic [ref=e1364]:
+                  - generic [ref=e1365]:
+                    - generic [ref=e1367]:
+                      - heading "Senior Backend Developer" [level=3] [ref=e1369] [cursor=pointer]
+                      - text: 󰅀
+                    - generic [ref=e1371]:
+                      - link "פתח משרה בחלון חדש נפתח בכרטיסיה חדשה" [ref=e1373] [cursor=pointer]:
+                        - /url: /job/37243632/46fa697a/
+                        - img [ref=e1374]
+                      - button [ref=e1377] [cursor=pointer]:
+                        - generic [ref=e1379]: 
+                      - button "להוספה/ הסרה של משרות שאהבת" [ref=e1382] [cursor=pointer]:
+                        - generic [ref=e1384]: 
+                  - generic [ref=e1385]:
+                    - generic [ref=e1386]:
+                      - paragraph:
+                        - link "Matrix R&D Services":
+                          - /url: https://www.drushim.co.il/דרושים-3795424-סטאריט/
+                    - generic [ref=e1390]:
+                      - generic [ref=e1393]: נתניה |
+                      - generic [ref=e1394]: 5-6 שנים |
+                      - generic [ref=e1396]:
+                        - generic [ref=e1397]: משרה מלאה
+                        - generic [ref=e1398]: ועוד
+                      - generic [ref=e1399]: "| לפני 18 שעות"
+                - paragraph [ref=e1403] [cursor=pointer]: תכנון ופיתוח מערכות Backend מורכבות, סקלאביליות ובעלות ביצועים גבוהים ב-Python ו-Node.js, עבודה צמודה עם צוותי Frontend, ארכיטקטים ומנהלי מוצר לתרגום צרכים עסקיים לפתרונות טכנולוגיים מת...
+                - generic [ref=e1404]:
+                  - generic [ref=e1405] [cursor=pointer]: + לצפייה בפרטי המשרה
+                  - generic [ref=e1406]:
+                    - generic:  
+                  - button "TAP שלח/י קורות חיים" [ref=e1409] [cursor=pointer]:
+                    - generic [ref=e1411]:
+                      - img "TAP" [ref=e1412]
+                      - text: שלח/י קורות חיים
+              - generic [ref=e1415]:
+                - generic [ref=e1416]:
+                  - generic [ref=e1417]:
+                    - generic [ref=e1419]:
+                      - heading "Senior Back-End Developer" [level=3] [ref=e1421] [cursor=pointer]
+                      - text: 󰅀
+                    - generic [ref=e1423]:
+                      - link "פתח משרה בחלון חדש נפתח בכרטיסיה חדשה" [ref=e1425] [cursor=pointer]:
+                        - /url: /job/37027431/d7fec236/
+                        - img [ref=e1426]
+                      - button [ref=e1429] [cursor=pointer]:
+                        - generic [ref=e1431]: 
+                      - button "להוספה/ הסרה של משרות שאהבת" [ref=e1434] [cursor=pointer]:
+                        - generic [ref=e1436]: 
+                  - generic [ref=e1437]:
+                    - generic [ref=e1438]:
+                      - paragraph:
+                        - link "יוניטרוניקס 89 בעמ":
+                          - /url: https://www.drushim.co.il/דרושים-1638772-יוניטרוניקס/
+                          - text: יוניטרוניקס 89 בע"מ
+                    - generic [ref=e1442]:
+                      - generic [ref=e1445]: איירפורט סיטי |
+                      - generic [ref=e1446]: 5-6 שנים |
+                      - generic [ref=e1449]: משרה מלאה
+                      - generic [ref=e1450]: "| לפני 18 שעות"
+                - paragraph [ref=e1454] [cursor=pointer]: About UniCloud UniCloud is Unitronics’ cloud-native Industrial IoT platform that powers real-time device connectivity, data analytics, and remote operations for customers worldwide. We...
+                - generic [ref=e1455]:
+                  - generic [ref=e1456] [cursor=pointer]: + לצפייה בפרטי המשרה
+                  - generic [ref=e1457]:
+                    - generic:  
+                  - button "TAP שלח/י קורות חיים" [ref=e1460] [cursor=pointer]:
+                    - generic [ref=e1462]:
+                      - img "TAP" [ref=e1463]
+                      - text: שלח/י קורות חיים
+              - generic [ref=e1466]:
+                - generic [ref=e1467]:
+                  - generic [ref=e1468]:
+                    - generic [ref=e1470]:
+                      - heading "Junior Software Developer" [level=3] [ref=e1472] [cursor=pointer]
+                      - text: 󰅀
+                    - generic [ref=e1474]:
+                      - link "פתח משרה בחלון חדש נפתח בכרטיסיה חדשה" [ref=e1476] [cursor=pointer]:
+                        - /url: /job/37180666/f336c6b1/
+                        - img [ref=e1477]
+                      - button [ref=e1480] [cursor=pointer]:
+                        - generic [ref=e1482]: 
+                      - button "להוספה/ הסרה של משרות שאהבת" [ref=e1485] [cursor=pointer]:
+                        - generic [ref=e1487]: 
+                  - generic [ref=e1488]:
+                    - generic [ref=e1489]:
+                      - paragraph:
+                        - link "NGSoft":
+                          - /url: https://www.drushim.co.il/דרושים-19502-ngsoft/
+                    - generic [ref=e1493]:
+                      - generic [ref=e1494]: מספר מקומות |
+                      - generic [ref=e1495]: ללא נסיון |
+                      - generic [ref=e1497]:
+                        - generic [ref=e1498]: משרה מלאה
+                        - generic [ref=e1499]: ועוד
+                      - generic [ref=e1500]: "| לפני 23 שעות"
+                - paragraph [ref=e1504] [cursor=pointer]: אנחנו מחפשים את דור העתיד של המפתחים והמפתחות שלנו! אם סיימתם את התואר, הקוד זורם לכם בדם ואתם מחפשים מקום שבו תוכלו להפוך את התיאוריה לפרקטיקה המקום שלכם איתנו. אצלנו תמצאו סביבה טכנו...
+                - generic [ref=e1505]:
+                  - generic [ref=e1506] [cursor=pointer]: + לצפייה בפרטי המשרה
+                  - generic [ref=e1507]:
+                    - generic:  
+                  - button "TAP שלח/י קורות חיים" [ref=e1510] [cursor=pointer]:
+                    - generic [ref=e1512]:
+                      - img "TAP" [ref=e1513]
+                      - text: שלח/י קורות חיים
+              - generic [ref=e1516]:
+                - generic [ref=e1517]:
+                  - generic [ref=e1518]:
+                    - generic [ref=e1520]:
+                      - heading "HPC Linux Developer (תשתיות)" [level=3] [ref=e1522] [cursor=pointer]
+                      - text: 󰅀
+                    - generic [ref=e1524]:
+                      - link "פתח משרה בחלון חדש נפתח בכרטיסיה חדשה" [ref=e1526] [cursor=pointer]:
+                        - /url: /job/37129005/30de3c12/
+                        - img [ref=e1527]
+                      - button [ref=e1530] [cursor=pointer]:
+                        - generic [ref=e1532]: 
+                      - button "להוספה/ הסרה של משרות שאהבת" [ref=e1535] [cursor=pointer]:
+                        - generic [ref=e1537]: 
+                  - generic [ref=e1538]:
+                    - generic [ref=e1539]:
+                      - paragraph:
+                        - link "אוניברסיטת בן גוריון (ראשי)":
+                          - /url: https://www.drushim.co.il/דרושים-3681956-אוניברסיטתבןגוריון-ראשי/
+                    - generic [ref=e1543]:
+                      - generic [ref=e1546]: באר שבע |
+                      - generic [ref=e1547]: 5-6 שנים |
+                      - generic [ref=e1550]: משרה מלאה
+                      - generic [ref=e1551]: "| לפני 30 דקות"
+                - paragraph [ref=e1555] [cursor=pointer]: א. פיתוח, תכנות, ייזום וניהול מערכות מחשוב מרכזיות והובלת פרויקטים תשתיתיים. ב. אחריות ליישום והובלת פרויקטים ותהליכים בתחום ה- System Linux. ג. ניהול ותפעול צביר HPC Linux וחוות למיד...
+                - generic [ref=e1556]:
+                  - generic [ref=e1557] [cursor=pointer]: + לצפייה בפרטי המשרה
+                  - generic [ref=e1558]:
+                    - generic:  
+                  - button "TAP שלח/י קורות חיים" [ref=e1561] [cursor=pointer]:
+                    - generic [ref=e1563]:
+                      - img "TAP" [ref=e1564]
+                      - text: שלח/י קורות חיים
+              - generic [ref=e1567]:
+                - generic [ref=e1568]:
+                  - generic [ref=e1569]:
+                    - generic [ref=e1571]:
+                      - heading "AI Enablement Lead" [level=3] [ref=e1573] [cursor=pointer]
+                      - text: 󰅀
+                    - generic [ref=e1575]:
+                      - link "פתח משרה בחלון חדש נפתח בכרטיסיה חדשה" [ref=e1577] [cursor=pointer]:
+                        - /url: /job/37068927/628cd28c/
+                        - img [ref=e1578]
+                      - button [ref=e1581] [cursor=pointer]:
+                        - generic [ref=e1583]: 
+                      - button "להוספה/ הסרה של משרות שאהבת" [ref=e1586] [cursor=pointer]:
+                        - generic [ref=e1588]: 
+                  - generic [ref=e1589]:
+                    - generic [ref=e1590]:
+                      - paragraph:
+                        - link "Elad Software":
+                          - /url: https://www.drushim.co.il/דרושים-6390-elad-group/
+                    - generic [ref=e1594]:
+                      - generic [ref=e1597]: פתח תקווה |
+                      - generic [ref=e1598]: 1-2 שנים |
+                      - generic [ref=e1600]:
+                        - generic [ref=e1601]: משרה מלאה
+                        - generic [ref=e1602]: ועוד
+                      - generic [ref=e1603]: "| לפני 2 שעות"
+                - paragraph [ref=e1607] [cursor=pointer]: Looking to lead AI adoption and drive innovation at scale? Join a strategic role focused on enabling AI implementation, building best practices, and supporting technology teams across t...
+                - generic [ref=e1608]:
+                  - generic [ref=e1609] [cursor=pointer]: + לצפייה בפרטי המשרה
+                  - generic [ref=e1610]:
+                    - generic:  
+                  - button "TAP שלח/י קורות חיים" [ref=e1613] [cursor=pointer]:
+                    - generic [ref=e1615]:
+                      - img "TAP" [ref=e1616]
+                      - text: שלח/י קורות חיים
+              - generic [ref=e1619]:
+                - generic [ref=e1620]:
+                  - generic [ref=e1621]:
+                    - generic [ref=e1623]:
+                      - heading "BI Analyst" [level=3] [ref=e1625] [cursor=pointer]
+                      - text: 󰅀
+                    - generic [ref=e1627]:
+                      - link "פתח משרה בחלון חדש נפתח בכרטיסיה חדשה" [ref=e1629] [cursor=pointer]:
+                        - /url: /job/37026348/2f6a9407/
+                        - img [ref=e1630]
+                      - button [ref=e1633] [cursor=pointer]:
+                        - generic [ref=e1635]: 
+                      - button "להוספה/ הסרה של משרות שאהבת" [ref=e1638] [cursor=pointer]:
+                        - generic [ref=e1640]: 
+                  - generic [ref=e1641]:
+                    - generic [ref=e1642]:
+                      - paragraph:
+                        - link "Yad2":
+                          - /url: https://www.drushim.co.il/דרושים-1477861-קורל-תל/
+                    - generic [ref=e1646]:
+                      - generic [ref=e1649]: פתח תקווה |
+                      - generic [ref=e1650]: 3-4 שנים |
+                      - generic [ref=e1652]:
+                        - generic [ref=e1653]: משרה מלאה
+                        - generic [ref=e1654]: ועוד
+                      - generic [ref=e1655]: "| לפני 21 שעות"
+                - paragraph [ref=e1659] [cursor=pointer]: We are looking for a BI Analyst to join our BI & Analytics team. In this role, you will work closely with BI developers and deliver actionable insights to stakeholders. What you wil...
+                - generic [ref=e1660]:
+                  - generic [ref=e1661] [cursor=pointer]: + לצפייה בפרטי המשרה
+                  - generic [ref=e1662]:
+                    - generic:  
+                  - button "TAP שלח/י קורות חיים" [ref=e1665] [cursor=pointer]:
+                    - generic [ref=e1667]:
+                      - img "TAP" [ref=e1668]
+                      - text: שלח/י קורות חיים
+              - generic [ref=e1671]:
+                - generic [ref=e1672]:
+                  - generic [ref=e1673]:
+                    - generic [ref=e1675]:
+                      - heading "DevOps Engineer" [level=3] [ref=e1677] [cursor=pointer]
+                      - text: 󰅀
+                    - generic [ref=e1679]:
+                      - link "פתח משרה בחלון חדש נפתח בכרטיסיה חדשה" [ref=e1681] [cursor=pointer]:
+                        - /url: /job/37261150/e7ebe04c/
+                        - img [ref=e1682]
+                      - button [ref=e1685] [cursor=pointer]:
+                        - generic [ref=e1687]: 
+                      - button "להוספה/ הסרה של משרות שאהבת" [ref=e1690] [cursor=pointer]:
+                        - generic [ref=e1692]: 
+                  - generic [ref=e1693]:
+                    - generic [ref=e1694]:
+                      - paragraph:
+                        - link "CodeValue":
+                          - /url: https://www.drushim.co.il/דרושים-1953469-codevalue/
+                    - generic [ref=e1698]:
+                      - generic [ref=e1701]: יקנעם עילית |
+                      - generic [ref=e1702]: 3-4 שנים |
+                      - generic [ref=e1705]: משרה מלאה
+                      - generic [ref=e1706]: "| לפני 2 שעות"
+                - paragraph [ref=e1710] [cursor=pointer]: CodeValue is a leading software engineering and technology consulting company, helping organizations build innovative digital products and solutions. Our teams work with cutting-edge te...
+                - generic [ref=e1711]:
+                  - generic [ref=e1712] [cursor=pointer]: + לצפייה בפרטי המשרה
+                  - generic [ref=e1713]:
+                    - generic:  
+                  - button "TAP שלח/י קורות חיים" [ref=e1716] [cursor=pointer]:
+                    - generic [ref=e1718]:
+                      - img "TAP" [ref=e1719]
+                      - text: שלח/י קורות חיים
+              - generic [ref=e1722]:
+                - generic [ref=e1723]:
+                  - generic [ref=e1724]:
+                    - generic [ref=e1726]:
+                      - heading "Infrastructure Engineer" [level=3] [ref=e1728] [cursor=pointer]
+                      - text: 󰅀
+                    - generic [ref=e1730]:
+                      - link "פתח משרה בחלון חדש נפתח בכרטיסיה חדשה" [ref=e1732] [cursor=pointer]:
+                        - /url: /job/37151026/60e92173/
+                        - img [ref=e1733]
+                      - button [ref=e1736] [cursor=pointer]:
+                        - generic [ref=e1738]: 
+                      - button "להוספה/ הסרה של משרות שאהבת" [ref=e1741] [cursor=pointer]:
+                        - generic [ref=e1743]: 
+                  - generic [ref=e1744]:
+                    - generic [ref=e1745]:
+                      - paragraph:
+                        - link "matrix (בנקאות)":
+                          - /url: https://www.drushim.co.il/דרושים-4002163-ערן/
+                    - generic [ref=e1749]:
+                      - generic [ref=e1752]: תל אביב |
+                      - generic [ref=e1753]: 1-2 שנים |
+                      - generic [ref=e1756]: משרה מלאה
+                      - generic [ref=e1757]: "| לפני 19 שעות"
+                - paragraph [ref=e1761] [cursor=pointer]: אנחנו מחפשים מנהיג/ה טכנולוגי/ת בעל/ת חזון להובלת צוות ה-Platform Engineering שלנו. התפקיד אינו רק ניהול אנשים, אלא הובלת החדשנות של הארגון. אנחנו מחפשים מישהו/י שלא מפחד/ת לשבור מוסכ...
+                - generic [ref=e1762]:
+                  - generic [ref=e1763] [cursor=pointer]: + לצפייה בפרטי המשרה
+                  - generic [ref=e1764]:
+                    - generic:  
+                  - button "TAP שלח/י קורות חיים" [ref=e1767] [cursor=pointer]:
+                    - generic [ref=e1769]:
+                      - img "TAP" [ref=e1770]
+                      - text: שלח/י קורות חיים
+              - generic [ref=e1773]:
+                - generic [ref=e1774]:
+                  - generic [ref=e1775]:
+                    - generic [ref=e1777]:
+                      - heading "Senior Front-End Developer/Frontend Team Leader" [level=3] [ref=e1779] [cursor=pointer]
+                      - text: 󰅀
+                    - generic [ref=e1781]:
+                      - link "פתח משרה בחלון חדש נפתח בכרטיסיה חדשה" [ref=e1783] [cursor=pointer]:
+                        - /url: /job/37176847/f71fa748/
+                        - img [ref=e1784]
+                      - button [ref=e1787] [cursor=pointer]:
+                        - generic [ref=e1789]: 
+                      - button "להוספה/ הסרה של משרות שאהבת" [ref=e1792] [cursor=pointer]:
+                        - generic [ref=e1794]: 
+                  - generic [ref=e1795]:
+                    - generic [ref=e1796]:
+                      - paragraph:
+                        - link "אביבית דבוש השמה":
+                          - /url: https://www.drushim.co.il/דרושים-1300154-אביבית-שירותי-השמה/
+                    - generic [ref=e1800]:
+                      - generic [ref=e1801]: מספר מקומות |
+                      - generic [ref=e1802]: 5-6 שנים |
+                      - generic [ref=e1805]: משרה מלאה
+                      - generic [ref=e1806]: "| 10/06/2026"
+                - paragraph [ref=e1810] [cursor=pointer]: Senior Frontend Developer At least 5 years of relevant work experience Experienced in building responsive and large-scale front-end solutions using modern frameworks (React/Angular/Vu...
+                - generic [ref=e1811]:
+                  - generic [ref=e1812] [cursor=pointer]: + לצפייה בפרטי המשרה
+                  - generic [ref=e1813]:
+                    - generic:  
+                  - button "TAP שלח/י קורות חיים" [ref=e1816] [cursor=pointer]:
+                    - generic [ref=e1818]:
+                      - img "TAP" [ref=e1819]
+                      - text: שלח/י קורות חיים
+              - generic [ref=e1822]:
+                - generic [ref=e1823]:
+                  - generic [ref=e1824]:
+                    - generic [ref=e1826]:
+                      - heading "Full Stack Team Leader/Senior Full-Stack Developer" [level=3] [ref=e1828] [cursor=pointer]
+                      - text: 󰅀
+                    - generic [ref=e1830]:
+                      - link "פתח משרה בחלון חדש נפתח בכרטיסיה חדשה" [ref=e1832] [cursor=pointer]:
+                        - /url: /job/37176866/b3e8b990/
+                        - img [ref=e1833]
+                      - button [ref=e1836] [cursor=pointer]:
+                        - generic [ref=e1838]: 
+                      - button "להוספה/ הסרה של משרות שאהבת" [ref=e1841] [cursor=pointer]:
+                        - generic [ref=e1843]: 
+                  - generic [ref=e1844]:
+                    - generic [ref=e1845]:
+                      - paragraph:
+                        - link "אביבית דבוש השמה":
+                          - /url: https://www.drushim.co.il/דרושים-1300154-אביבית-שירותי-השמה/
+                    - generic [ref=e1849]:
+                      - generic [ref=e1850]: מספר מקומות |
+                      - generic [ref=e1851]: 5-6 שנים |
+                      - generic [ref=e1854]: משרה מלאה
+                      - generic [ref=e1855]: "| 10/06/2026"
+                - paragraph [ref=e1859] [cursor=pointer]: Senior Full-Stack Developer 5+ Years of hands-on experience as a full-stack developer Proficiency in one of the common frontend frameworks - React, Angular or Vue Experience with ...
+                - generic [ref=e1860]:
+                  - generic [ref=e1861] [cursor=pointer]: + לצפייה בפרטי המשרה
+                  - generic [ref=e1862]:
+                    - generic:  
+                  - button "TAP שלח/י קורות חיים" [ref=e1865] [cursor=pointer]:
+                    - generic [ref=e1867]:
+                      - img "TAP" [ref=e1868]
+                      - text: שלח/י קורות חיים
+              - generic [ref=e1871]:
+                - generic [ref=e1872]:
+                  - generic [ref=e1873]:
+                    - generic [ref=e1875]:
+                      - heading "AI Solutions Architect & Senior Developer" [level=3] [ref=e1877] [cursor=pointer]
+                      - text: 󰅀
+                    - generic [ref=e1879]:
+                      - link "פתח משרה בחלון חדש נפתח בכרטיסיה חדשה" [ref=e1881] [cursor=pointer]:
+                        - /url: /job/37042061/77936c98/
+                        - img [ref=e1882]
+                      - button [ref=e1885] [cursor=pointer]:
+                        - generic [ref=e1887]: 
+                      - button "להוספה/ הסרה של משרות שאהבת" [ref=e1890] [cursor=pointer]:
+                        - generic [ref=e1892]: 
+                  - generic [ref=e1893]:
+                    - generic [ref=e1894]:
+                      - paragraph:
+                        - link "אומניטלקום":
+                          - /url: https://www.drushim.co.il/דרושים-20979-אומניטלקום/
+                    - generic [ref=e1898]:
+                      - generic [ref=e1901]: רמת גן |
+                      - generic [ref=e1902]: 7 שנים ומעלה |
+                      - generic [ref=e1905]: משרה מלאה
+                      - generic [ref=e1906]: "| 07/06/2026"
+                - paragraph [ref=e1910] [cursor=pointer]: אנחנו לא מחפשים מפתח Backend או Frontend סטנדרטי. אנחנו מחפשים AI-Native Builder. אם את/ה חי/ה ונושם/ת פיתוח בסביבת AI, בונה מערכות מקצה לקצה תוך ניצול מקסימלי של הכלים המתקדמים ביותר ...
+                - generic [ref=e1911]:
+                  - generic [ref=e1912] [cursor=pointer]: + לצפייה בפרטי המשרה
+                  - generic [ref=e1913]:
+                    - generic:  
+                  - button "TAP שלח/י קורות חיים" [ref=e1916] [cursor=pointer]:
+                    - generic [ref=e1918]:
+                      - img "TAP" [ref=e1919]
+                      - text: שלח/י קורות חיים
+          - generic [ref=e1924]:
+            - generic [ref=e1925]:
+              - heading "חברות הייטק מובילות באתר" [level=3] [ref=e1927]
+              - iframe [ref=e1931]:
+                - link [ref=f7e2] [cursor=pointer]:
+                  - /url: https://googleads.g.doubleclick.net/pcs/click?xai=AKAOjsuxdAsFuELnN5PoUmZFiK_m0-Je50cpnTdYjzL7IIsMXhJ_mfmfWQTLRvAke8Y67WoaWPfgfMeoSEWR1-Eo5Nt8MqC1iKnL0yxsU4L_MCB7MzNqvSsC3NLeWDGQno1gQ4ReXoAPzpjIOSX4f0lUawHt9owvFcBX3-oLEnFH-zKiabnDd8FSH-fVxcfc3g_ZNeyHcsMUJ8ajWur5dZlq8c_AZWGIsZwYPcBPcMe_SsenCgWsuLVlP14fi77Hg79GDRc4-zRxgnE-T_ZcKaj2BRy7LduzaVQzx81NXrs3yzyemo_pulj6RZ3Zf8gRLYXEN6Nlwh6p07q-0iUqWsCWa0b7kZu8cYXs4Gi2bxmpMlO6DNDBv2FD741H_yXBoR5awXXwErbaPFnx9pY3vA&sai=AMfl-YSpJ56N_QMNFOhWWGUNGLRA5Qkc_sKlD647I8RYvTqsVaEEs-xc2rPXKe6STQz3U2OXilzHpJmS0u3U9u3mlyQZJSN6IAYQQNc3Vi-rkh7CF8ABcTe9NHqMBaTHlVuRy1IYcG7SlMdVD2LqYJhHLXRUg7bTZ1Gm6XyuBOyEQhd0S3VcKd-s1L3Vw5uhP_JDfUiDpbsar-NvXrgXMmbzBzP7L7RJmg0OeNcSG-wDZdyNrVgmfGebeq0tfei5ZtvpHSPLcQHRe2SA5NZvdxnbZiByFmhVB80mdsiKlPoEWXsNiV4kzg2GcdPjX5FofWhv5gM5Ie2pRBO8vyaIFhYDgir2K4Ys6sKLH7Jrs3QoM4klNS01q1CPbQMiuDaD0dShxQdcBneoSHPBHBm6gw&sig=Cg0ArKJSzHIKyEVcmcKP&fbs_aeid=%5Bgw_fbsaeid%5D&adurl=https://shorturl.at/CzppZ
+              - iframe [ref=e1935]:
+                - link [ref=f5e2] [cursor=pointer]:
+                  - /url: https://googleads.g.doubleclick.net/pcs/click?xai=AKAOjsvsiEH6gG7DaaxesCQa84oAcNvhtxPzlOOfeKYgT54r5z-3c-uhFShRitAldDcIjhXhHezF7pIYm6XttmKuTbwoLgsrmwfTtau9xOd2hEM611JYoy5hRUArzfMY0ucNKZss1_tUrQxxuXrQIwGZm8P25NexV4kLF8I-V2dZWD2PaAlj0uK0Xvy1x99eJM-jaZdww-5i7auesoI6aIygUP3ITca15DPIPVKZXtSG7AQiCsKsCwM6KTu1W-H90FR3QtPG_Lf5okBsppfGSxvFDt5AFx01ut01XcEAJ3p0hcO5F9ePDXv_peV8R4MXkXlUb_542jLeICGe9q50YpfddnsPTGISjcPvq9sDsJ5XqrRS2EvLWxpEdo6Okb3H1vhibQQrTc4iLvaQ_87aTw&sai=AMfl-YQtAEeKQ-gOrVvTtxDg44TzlxTaXNXw0dxvUudA4FAtg4jQ_sO6Mm2XcoekNzhIKqTYqXtKLFvSISf19qJGUl7dUkCLfmEktj4ef1h5_0MU92gimnUW2mSIuw60hbEccZWcmVzjIfn3wXHt5K0yZWBfXjeDDvrfHeXtjn_3blt39XsLn4Z2MyhwK7dBU5aqv0uyuv3I0mvAKMGfDicm9IYKJOHVfCoXBJRdAszziAG9Cp0TUZXCct4dSayBiET-8xahvm1uKsdgDKK7ODp7hOsCd4kSHGafahqUsMlmGoaD8xNRVcpwStnSQ0xKP9TKRfBOPSDwsU_YtSHd5ogcXacnGeTj3xEvlp6edfTk10b55ARTXWtBbrvNQEO1r-tnErwH6DMFNz6TLDvqdg&sig=Cg0ArKJSzJYnvNtTpCmp&fbs_aeid=%5Bgw_fbsaeid%5D&adurl=https://shorturl.at/pNLTa
+              - iframe [ref=e1939]:
+                - link [ref=f10e2] [cursor=pointer]:
+                  - /url: https://googleads.g.doubleclick.net/pcs/click?xai=AKAOjssTaU9XUa0TMrm7Da-XKaQO6_ZWEnnobh3UkgUB-1HVh6qUrwfcB-kyS7CJ4RDNWSGa7SuAbn4JzAP8DbP7tCj3SI6yIFdq9LaqqPXY_r5EKRx4EIG-13qDDYUEPhco7MrPc9_q0Bem-XNNinL0awanD9uWiXj-74AXiUVh_jGyoRAemjoG-axgNH_epuV5mqupF_ddSJy69RFo2g4p9YYLrNt0GUJiQoR3Usml8Td7rITEOVaQTsOl6sOxUCYGeuaNwCc2LxjzYFAkGG502S0sQLhmjoa76Lj-Q61MlFLqas40AEYJgwEBsf_9NWylaNgaNQ-BYMx-Ls-aSkFKUmfoLohgc5ZkVBJKP0-VF8sIG5M3JnetRtdo_sGcMdyKC1HL8r2rPXIjyxCTyA&sai=AMfl-YQ9UeygS-OTLt1tUqW5-tz0G8fOJ8A0peJlBxa6WEA4vkJK92uSc4jURxkLheedPz-H5Higj3IGD_FpVol_71KZonEuKhaNDiSDxChh7QTDsrqof6SuvCCBEolBn4JNEukJQWNKiSirl8TeuCc9A98KKL_47Q7qkdVGdRI7Tv0ebWzvCamNJq3eSu5GDrzZ-JXrHju5pKs0A9mlVeB2NvUiTUz0OSof0V1Lr1hbUY0pdFUZ1rNSdX4kvY3Z9WzEgCr2WRSi7HiyItkzUjgJGDjxW3MXSEMJm-c6HV9JUKyV-0Yj8L3vTpxGGlRQat-FvdpSsXrxcgBb_8Tgs7BljpL2DYazSwsz8QbLh2EEtvXGdqPyhZjRZFRGLbLui2ayB9twu1ub2yIKqZdk&sig=Cg0ArKJSzPLLrChgnSC8&fbs_aeid=%5Bgw_fbsaeid%5D&adurl=https://shorturl.at/mknGi
+              - iframe [ref=e1943]:
+                - link [ref=f11e2] [cursor=pointer]:
+                  - /url: https://googleads.g.doubleclick.net/pcs/click?xai=AKAOjsvWd7s5bhutui6gVrbSj1_2EGaCUkwWwjZyoJl58cI59-WYFijnt1NAogXCEaMQpggSeQDP0QBjVpvMx9XYww80ZEyY34ZiV0HEaIVP2R6MKLzmYHDJVACRa1tuVmEGYJ6T40AS2d8ZHuvV_4mFHwMNRh0d59OYwqNfMZCDqrwmqR1jxLihHvdAdCUxY04A8bsZB-qwSrd7B7FKWRVy6Q_z_iVo_V-rno-c0yWRQ6IswcLodmCNl7KogG5GkvZl6yvffaHuAQVHnyyKZWW4aqD_dLldg-cGIz5mCQOJi0PZ14ZLr6z3qqeBf9kymfKKhBzdnFzLmoURzKVwvrOd-JBqppXTn7XwEtzpIQJlxG1eUZAcNtsYBNgDOadiy-eS_VvAI2c8lT2anEJpIQ&sai=AMfl-YQ_Fbq79o4TpWbkDIRTJnQ5WY5DXGxgPUhcu9mhatkK5pRPsODNSqV_1oQOpXdpeOWLv9-cu97yH5Mx7650Exei2WfzOUixTDitQiRFPT6Bq01FZqn6TlYhJb2L_erypt8xyphNQvoTj-6TagrBzWMoH-ybRJNuy8NOKwGVw47WRTCiaRYvmNN9RAydfOyJd75mZHkD480e26U6BufYDiqxzDW2ZZ16wjlOsSi63eCyQCm2KL35Qw64wEnkY43_24mkSOWOpSNQhBznjxb84bEQeax_KFX_jhy3fH4iYRCB4ziveVcILZWhoDG75spQW6T7yYQ1tOQJT1v7gvoscv8Ch6k288IEfCnnnb6KxsmZKTtQa4em-vkpE_eZwXXvWBuo76mnLlV5sFivWQ&sig=Cg0ArKJSzACBmLAOj8Rf&fbs_aeid=%5Bgw_fbsaeid%5D&adurl=https://shorturl.at/x0IBW
+              - iframe [ref=e1947]:
+                - link [ref=f6e2] [cursor=pointer]:
+                  - /url: https://googleads.g.doubleclick.net/pcs/click?xai=AKAOjstT7chfIU0jlB9F1UJo81svPDFHdWh2inczI3oRT7aoPaiWoYYol5ehX11CiuptmpDxbPKddZC_DtOf6GQYfcYZsi2LSXq1hOv2Jz29mcrgx_TxUlyuTHHTmX69kGvil80GbzzJQ4YBVjwKiPP0z0ac07UZzzBdKOmI044060IuO9T4blOj6572gxgxq9Y2Y7R4vut_VyCVA-8Y1A_hcDrNhL5Nhl_kn-1TlV0808W3EP2nFgGaiBQOKXRJnOtUFRcu--N9BbiKrzpJscQt6UwTnbvrxI0JRM5Ko5eSATLQFxbFNGM9lWD_RiYhSgrhBqas34eVJB_qIQzaWrBOEIwf6b3yB7Ng--10LHxyiMRoI40aHV80JrRu56RQMX-fPvSX5waaVydNgIEX4A&sai=AMfl-YS2UOb7OJjAldaSZhu4zSzhgfm3qysuXNVQ0P2onbh0BTR0n6Gvf2OlNZEpNAKo0hlw-71gJuoC1hoRpy0Af1WizLO25vQ73RDf9i0rJJyvdn8LVSig9VOpPvDl9fWEIBayQvfpoo9XI1KF5aHVre-3XDJ5eso34Xqod0aEwbsWOEXWaBbSJr5U80O6rB0Ra6_KtSVfsWauWLyd_BCI_CLnQjsiNYEFiHktAHwuFRsyESCSE3EBRvTIOUXHiEZM6jrF_WnIizNcLFEC74V0qfdehrde8H7ForeP1AC3W9gVwe0rOTCJDRy2Ow1ULIVsGKQ0ItOvgdhhfTwxqJGasjPEkFVm3_RZ1ALp3UuepLQSmjH02J2Anu8IuQeVY-St8rwK7YWpYuSL_iZn0g&sig=Cg0ArKJSzLS4p3v4b0Rm&fbs_aeid=%5Bgw_fbsaeid%5D&adurl=https://shorturl.at/kfObN
+              - iframe [ref=e1951]:
+                - link [ref=f4e2] [cursor=pointer]:
+                  - /url: https://googleads.g.doubleclick.net/pcs/click?xai=AKAOjsspLxZBHnjW4YQANF1ccnI0nZSXHdjcCGQYnCjuTo9IbFdeujckO3AaIxuvhlTwnEHP0YJIQCQ9Gj0eIDS8h4hMdp6LWwcuYSVX4KN3E1hrCQRT4MLhGo3X14ifowBoAd9OHP77L4DHrI6KSoBeCS_juvWXQWgTWdJlIhGr0_ffdOG7SJluV2VavlY7ZLYIBxwBd7eFIdKgeN_kEEXdp45TZGLZa3dnHmEkMDUrblQ0184GhbHBBP6J42Y-Z9WEAYKH4YZy6cYPOaWSEK9zjJUWF0rKFupvxsecdMI5gRMgXxRayilKWSthKOx6cnBCfg5lJ0RPAdubOoPW4iYC_9PT5fvWkDqhTJJaSxMkw2QxcftcgM-XGGSO4U0kbN3jvcm0wTkZIYnocPNylw&sai=AMfl-YR1k3Zhk2TA9t-aosD94s1zrQyLcN_3JDel9X72umqwp3MKWgLUrMknRPG3X_5Tpx-UrsNkbpYs7VfVwaqFYy1Z8CWvBWHl3ULlIC7E_MoExxFWFwFnlUK4T7HV53BrIXiHjIqyfbsvHZNigrLBiz-FHQeH47QLXljjW5_mxUVc-ENVkMoU2hHtRJBhugyZWirKQZoUwzBbYpBote5xgLA5a-MDXaCEYCvlWs-JFrzTp_mt4JYAISVMMREOTwgtSVGaYKMeLFXHmWZ2YpXgnKpUNH2Xkxc7fXgBU4qcAfaOw8_mn-fMDFnAHbTpOzLvABi1ZxBf9l-OqPSmwmExjPn5T66ZyqJSJndQ_iBIs2_EEH6OX1QqsylUJM2u0AKhTSSHwqqL69WYxTHx4w&sig=Cg0ArKJSzKSCaXWFJ4xe&fbs_aeid=%5Bgw_fbsaeid%5D&adurl=https://tinyurl.com/4kucf9yw
+            - generic:
+              - generic:
+                - link:
+                  - /url: "#"
+            - generic [ref=e1952]:
+              - heading "חברות הייטק מובילות באתר" [level=3] [ref=e1954]
+              - iframe [ref=e1958]:
+                - link [ref=f17e2] [cursor=pointer]:
+                  - /url: https://googleads.g.doubleclick.net/pcs/click?xai=AKAOjsvu38KzgtbfYYCsXeJsaNA4veDdwvS1m-USg8WRlCBUs-cRyTaK9nxA_vHqNI9LvxanzuHxMwE4LFRGSHxOGm2a1A0bIkeNwTY7ne6bUlZ3cZ06wV595jmm2lIxtV4DG0ERULjdtyRVaENLOp1zYqXbz0vNNqb_yjQ5Okve4o1I5s1t6a41-d5p6Fe7fRk6gXPBRZeTw3ofnp-43MCLahZ299YjXtcBKYmMQLUngFU6XFlzgiLesc0Jai8BKqTZlxo0DXdc2R7iNKFfvLGuGyfIcNGRAz7bM2uir7_sAksuOdwCMVlU9FsE6D2QBkmpZcyy_im-jSWDzOnKDC_e4y2-3Z-plzqs_rnAlZgq8ikrXyy0ZhC8wVl7zjAkMuYtRpOhJWBpbDS9PO88XA&sai=AMfl-YSYr02b2aeYzr_fa0U_0Netty1loBCic67UE7lZT7u4q-hT5PqYtZkTgbOQGxWotBlvfyHDVhPN-WjdktstB5Y2ON8mNH7wJYdv3iDf1LFxOhMpjDsn6ArkXnOZPRNC3a_i0E5P5FcrEZOpZ9dW7pfiHZC386pMDX8ptqM7fuMHYksM2cA-kKOxgafJ-LaowjbCR0lVxASu9ayD-ULz2j-SaYRhmEc7lA9Ep0uYnteNSNOkc9wGHWpCzndqJDNU88dDwdGxXlCOSQ4Nb96OY5Ee9pK_G-WDqx2FpvkQYYOPkNdi9FaIdiZ_1fG40OxblBbYelu63Bn4oO372JfVnw4i7SMULZarqugur68J0tIsi2LfmVJ8dbQvfnw8em8H41d-5ovbumFqBmbj&sig=Cg0ArKJSzAciW5l5WIu_&fbs_aeid=%5Bgw_fbsaeid%5D&adurl=https://shorturl.at/CzppZ
+              - iframe [ref=e1962]:
+                - link [ref=f12e2] [cursor=pointer]:
+                  - /url: https://googleads.g.doubleclick.net/pcs/click?xai=AKAOjsu0lxVIPxmseZd-58tr_b2Yvhw6Q8-yE5xzbJxqiDDZ1avJ_0i-YK1Uf2tvJyALzzsaG2St0QiueGTSCWm_DhJSyjLR982sQNSrR01VEnNWUuz4GNq1E5v_0n5Z11g9mpK3-AF5UgW8GFlmO8wi9P2b3c-tl8rxI0eaqf9YWYFVrAnx7-ml1BGxpP_7Jt7PevEZ970m5ESPLfVZ2McnvDSP7kggjQd1MiSAVEwEHkgHbzC5gpOda48xzmqv_YADOci1q8Mfkko269spilueo_IZYBrvc2DccAYdKbJYmal6uGjPBxXJOcMR5Xd7G4iAGWo5LBtxjvgPizD9igd1bEmKQBhdzCBMz7TPmATaubiRLCBvUhALXsOch-6-uCP08yLzGVTSAFjEm-H24w&sai=AMfl-YTZmwyZViTD-edxUMqea2FDIFemOvoPm8vuOVvc_iHdl6JU0dB0nInDdoUKa2X_OFWnkYqRGW_A5n0YVAIA5rL6cW3xWpYtaDgxHpH0j5V0OJUO0Uqc8BFq40z9_xgLs1zPNRMzcEOrep3tLFdbzGfkmcdIuSoFcPzH7Xg--GHg6ZHmZbttw88G-rPz96HuPJ631QxyggaQC9_OXHGHzbfKQJoakJUh-5kB0k9QIQ690GHizFGmog-ZVlchgx_MePevH5TNfXdl1f0cSJsTkuf3JGXZsJTYLhm91USyGtoEEoYwLTJn4t4A6pMZpiT2Q0eCtD_K0N7OIKNL3IjhcYE5OSYq5wg3WA3dTP7BU2nnTFIjVqgbA5G8Fj_p3T-OHb0pbFQZ2B8FuYtKvw&sig=Cg0ArKJSzCP-BX0DHcSV&fbs_aeid=%5Bgw_fbsaeid%5D&adurl=https://shorturl.at/pNLTa
+              - iframe [ref=e1966]:
+                - link [ref=f13e2] [cursor=pointer]:
+                  - /url: https://googleads.g.doubleclick.net/pcs/click?xai=AKAOjsvJEpuPEH3pxqLsSzKrLK1v3fKeowYw8oubKICUSV490la0tqz8GcrYSZ6zkZIJcq-ukY5thxNBozlsf2CbJ7W5zAkfTBioe_8g9Pde9M2KsbJ1aDCWTNl6iyAj7Q2Tx4RjZ4DopnBw5isUuN6heYpLOtmD2Pc0zhmE60iUeMSX9xfZXDkKy0BTHBJBX3TdY4kZLBhgKuwDrIemUaalImD7leehNNnTB9bbZ1pehBFwa3PiO9oHdxiNxH0Q_cbwmBM-Zd5s0AHRyDD7YASgeWOQsddcUt_mCuu9wJm5l67xm5fOVSSY3FYGXAqghuLuzWConq3lU9cozmjif8GT-JtTEP1xXFtzWUzQT93eUNrKlxA97i1vmMxvOpXJ5VKopz4XGTaXED_KjaqN2w&sai=AMfl-YSBA-FlM536ZcTzaKEHDWTK4TXHZnxF4XA5ArVs1rRob71UNTIdeL-RWS0h7sGjUHPnfLfl6rwq6IcuVdEzoimrbAi_OQi2UXT5aUaGuds4F3yY-GLAdT3cJrMusYGiAprN1zi7fk10eShS9woshZf1ZglO1qNY8tWkx-WSbnpXFDr5UaWbLYdNO2PnLP0ktSYAxKMRlaW-Bw43FKxwWB8kP9J4efJ3pJA8M8e1tAgHyEK8VzeyUOBTX-qm-Iq25GMszmrj_7ff1LltWOoa2vxkiIAjsQS3qN8znmeTHhEfOppjUUrsUr1Z7S5JtBPsUMliz_esar0lM_La4amE0VgmCEIO4FigD3bsrHAxg7Tx4bvQBIxILkIGbItBqcBRdlFU8t9HS3J00csCQg&sig=Cg0ArKJSzBqbhYtoZpu5&fbs_aeid=%5Bgw_fbsaeid%5D&adurl=https://shorturl.at/mknGi
+              - iframe [ref=e1970]:
+                - link [ref=f16e2] [cursor=pointer]:
+                  - /url: https://googleads.g.doubleclick.net/pcs/click?xai=AKAOjssmgIWM6N_YYHzevRL4RIsiY0tnciQRcuvrHU5BKuwhGAEHcefW-c4jeSQ3FN8sTbsil39wyaePEpBYkuOiwAcB_G2hmgVSY7OnPhSDycX03SJQB_Mxmaf2UWMEhq4DdtVKvy33LCkndRDlTxHl_PVXb6FAnCKe13WfH9PnPm3HTMhIK-BOKjuYLwgawwSzZw9fmY3O4q1Bau0kwr28wutAM01YbEUtOhwdOlgiIzf7m7IIRxBxgsMuft5jesGyape7AhE8tchfht97QoXZhOqu9kV-bUonj95sKfpjar2BIPAnxWn6SYoFeVPhDh7FgztTTEmTBYjQ32pGJemmQVqO1KCqacX73eFM56jFpRHo3h-eOjEC4Dd7caY5bOj6OUTxySRlWRDA_k7LndI&sai=AMfl-YTVz6ZZbLneYnx5o81lkb1P_iSjhtzTO8HxSkJ5ICgvDlJ1RwK_euHVlM6zQUaLRwS7wwMqQ-z9O492_P2ZAS3ipIRQACcOymJ2qeEECITFJMi1Z8XFAwqcWrSROvGNXIC13T92sPriPPWdOuKhzRdxVa7huZHcTTvjKPkkl-yihRthPP4xWtkzcbRdgaHPtzQQwoE6eWyqDhSdMugwllEmd1yAQt5Vo0RBgkNiH3UIN5QPTn00FiKMlu-6OOfUSlAKM0g-sR0EFMSSIr2IG0m5wmyGQqhp-FGH4ZC2wzG_LrNjGKJXwam012kxcn6VmcOwDRirYgsE9IkxkQ0WIbP7hcCYNFE5YKeGeNckQvf0jLzC7CwA5xWgu8Xn-F95K_9jEkHrx0aY7jA2&sig=Cg0ArKJSzHrDqcb9_jnn&fbs_aeid=%5Bgw_fbsaeid%5D&adurl=https://shorturl.at/x0IBW
+              - iframe [ref=e1974]:
+                - link [ref=f15e2] [cursor=pointer]:
+                  - /url: https://googleads.g.doubleclick.net/pcs/click?xai=AKAOjsuNejOoJaPEnCVnXF8nSttPCQqHdjRxKEG-5uNKm1sN3I3AB9m2WAbcTPkU-309hE_3mpit6sD1PAGrbyCALWP0Vs_fEogcUfhSzz5is3xoVAWi6ahX4hYeQ4_SAqZik1kIizOJ_Mxg0nmtZ90yGypCKYrzPq4pEZn5y0mEClnBNrIkda8F-E1G7llvkHuFqk5VOTEz56eyyXMwyhoU4vED4hrskZD0VJK3IAWbtki4QKFL30BuA5-Rjauw_ZJOe1lzweoDrmbu-IkFhWgFcJKv2VTq4_cuhr8tuHEEbQjxdoIjkrWDjuLf04KcyLObIHV79lEAWsDWDw9rf5QsIh3Hpv4K4now8DL1sLBIsaRHE1bwd6J1RcbpWzfovUvwSuA2VkXkduwtacEMSkA&sai=AMfl-YTLwg25QOtv3ujEYZ1ByskqqnBFEPb5awecRGT0ZfYHj_uAtfqAs0Lm72uMZAd9YiagZkfHq8pXjJiXeLJ8mmJIBUGQcICpdhR4MsqeqUuzB2PaHtaZ571QnOOY7qaZgEJNDOX4xwq3Gji86cQGhDZMXtLfMPTVSNIjlLwZTWW1zpfWMwwA9Gjx3jkoB9yVZ6uy87Z3mhZWpKRzjFpoDD_Dpa2nfhaSUaMSPzQR4IeT-e8ikY7yy_-KtKI63U9YihYJcUsKFgsIAqp2aVmgNmZkYksYXtp5Fhr71c7d9EY6XGDi5agLD_fFnQjUEZ6Fd5V-T4h23WA628ML4Pwv5OcAp8xbM-vmqpscD6BWscK5n0XObZtIjq1uuxURy8J-8llSjp37VK9gmYcq&sig=Cg0ArKJSzLEpKppqHMMk&fbs_aeid=%5Bgw_fbsaeid%5D&adurl=https://shorturl.at/kfObN
+              - iframe [ref=e1978]:
+                - link [ref=f14e2] [cursor=pointer]:
+                  - /url: https://googleads.g.doubleclick.net/pcs/click?xai=AKAOjsu4X-OwXlB73aiWKM-3G3QBRTQGt_e2b1JcaMDDFjcxByOv0djF9imr1rf0UJ-UF1XN2jF9Jqny9ri32mKgkw6bpRfzC-ChO4ZC7nPlmAphEkq72O0HQKbEdmA9lkfEvR1Fz1hxD-TL0scDRLDb32wqFNremNtOMSp8wtRwURX9CWr1RQIYvhGT7AwTFaLf3R1ErbhnpVRYCcs-6GsrRk0siWLgjQppHfDDGHxwo0A9g7eaDHy_DayaHCATIgA6866k9cELvbl9LK0_5YeLnCjdhBpxJflDpvrIkPAubFQG4LTezIzg0f6Q2I7-h3aZ_8GvIiE90vaOTZMOpSiH2XzrW7KG3rn3WnGfBIZ1eljf5BKPjvniqXsm-8jKRzr0ANU8uqZGe8W8zihPYVg&sai=AMfl-YR_ezoErccsInB884eUfGlM7Xu9XKHed8kfBIJDHg0Mxmf3tZSnnZ--k-OxKwYXH2RX1iu8W4cZj0wbioXrE07lIg6ub_rY7c284VXO0vyHyDVppE7xJ1PYUY3dKsPVhztI28iPwj8keXRJTT1Ay8Gnp6glVRVLepvzu2B4er_TwovNaPkCfJNHKp7bnrI4wWceYonu3IdLkic0NaN3zdcbalmH8PSjDdgYvVDx0ezs5QQgsbDqbE14yYczFhosWpmZdkrM3CEkPFIMx1AQ-eJiMCVhGB3X1O87rsvRPiRG0dRJg3NvWsG8nhzL1OxxK0JnhYGvi6slNcSmmG15PlAc-kx6qQBgueTo5P2NPlyCp6Db1mqMsIOkyvN6FnyEJouJvJsQUkYyUqF31g&sig=Cg0ArKJSzMXa0Q3CzUiu&fbs_aeid=%5Bgw_fbsaeid%5D&adurl=https://tinyurl.com/4kucf9yw
+            - generic:
+              - generic:
+                - link:
+                  - /url: "#"
+        - button "הצג לי משרות נוספות" [ref=e1980] [cursor=pointer]:
+          - generic [ref=e1981]: הצג לי משרות נוספות
+    - generic [ref=e1982]:
+      - generic [ref=e1983]:
+        - paragraph [ref=e1985]: דרושים IL אתר הדרושים של ישראל
+        - generic [ref=e1986]:
+          - generic [ref=e1987]:
+            - paragraph [ref=e1988]: דרושים לפי קטגוריות
+            - list [ref=e1989]:
+              - listitem [ref=e1990]:
+                - link "דרושים כל הקטגוריות" [ref=e1991] [cursor=pointer]:
+                  - /url: /categories.aspx/
+              - listitem [ref=e1992]:
+                - link "דרושים אבטחת מידע" [ref=e1993] [cursor=pointer]:
+                  - /url: /jobs/cat30/
+              - listitem [ref=e1994]:
+                - link "דרושים אדמיניסטרציה" [ref=e1995] [cursor=pointer]:
+                  - /url: /jobs/cat1/
+              - listitem [ref=e1996]:
+                - link "דרושים אופנה" [ref=e1997] [cursor=pointer]:
+                  - /url: /jobs/cat32/
+              - listitem [ref=e1998]:
+                - link "דרושים אינטרנט" [ref=e1999] [cursor=pointer]:
+                  - /url: /jobs/cat28/
+              - listitem [ref=e2000]:
+                - link "דרושים ביטוח" [ref=e2001] [cursor=pointer]:
+                  - /url: /jobs/cat23/
+              - listitem [ref=e2002]:
+                - link "דרושים בכירים" [ref=e2003] [cursor=pointer]:
+                  - /url: /jobs/cat2/
+              - listitem [ref=e2004]:
+                - link "דרושים בעלי מקצוע" [ref=e2005] [cursor=pointer]:
+                  - /url: /jobs/cat3/
+              - listitem [ref=e2006]:
+                - link "דרושים הוראה" [ref=e2007] [cursor=pointer]:
+                  - /url: /jobs/cat7/
+              - listitem [ref=e2008]:
+                - link "דרושים הנדסה" [ref=e2009] [cursor=pointer]:
+                  - /url: /jobs/cat10/
+              - listitem [ref=e2010]:
+                - link "דרושים כללי" [ref=e2011] [cursor=pointer]:
+                  - /url: /jobs/cat8/
+              - listitem [ref=e2012]:
+                - link "דרושים כספים" [ref=e2013] [cursor=pointer]:
+                  - /url: /jobs/cat9/
+              - listitem [ref=e2014]:
+                - link "דרושים לוגיסטיקה" [ref=e2015] [cursor=pointer]:
+                  - /url: /jobs/cat21/
+              - listitem [ref=e2016]:
+                - link "דרושים ביוטק" [ref=e2017] [cursor=pointer]:
+                  - /url: /jobs/cat20/
+              - listitem [ref=e2018]:
+                - link "דרושים מכירות" [ref=e2019] [cursor=pointer]:
+                  - /url: /jobs/cat17/
+              - listitem [ref=e2020]:
+                - link "הייטק חומרה" [ref=e2021] [cursor=pointer]:
+                  - /url: /jobs/cat4/
+          - generic [ref=e2022]:
+            - paragraph [ref=e2023]: דרושים לפי קטגוריות - המשך
+            - list [ref=e2024]:
+              - listitem [ref=e2025]:
+                - link "דרושים מלונאות" [ref=e2026] [cursor=pointer]:
+                  - /url: /jobs/cat12/
+              - listitem [ref=e2027]:
+                - link "דרושים משאבי אנוש" [ref=e2028] [cursor=pointer]:
+                  - /url: /jobs/cat13/
+              - listitem [ref=e2029]:
+                - link "דרושים עבודה מהבית" [ref=e2030] [cursor=pointer]:
+                  - /url: /jobs/cat19/
+              - listitem [ref=e2031]:
+                - link "דרושים עיצוב" [ref=e2032] [cursor=pointer]:
+                  - /url: /jobs/cat26/
+              - listitem [ref=e2033]:
+                - link "דרושים עורכי דין" [ref=e2034] [cursor=pointer]:
+                  - /url: /jobs/cat14/
+              - listitem [ref=e2035]:
+                - link "דרושים מדיה" [ref=e2036] [cursor=pointer]:
+                  - /url: /jobs/cat15/
+              - listitem [ref=e2037]:
+                - link "דרושים קמעונאות" [ref=e2038] [cursor=pointer]:
+                  - /url: /jobs/cat33/
+              - listitem [ref=e2039]:
+                - link "דרושים תחבורה" [ref=e2040] [cursor=pointer]:
+                  - /url: /jobs/cat29/
+              - listitem [ref=e2041]:
+                - link "דרושים רפואה" [ref=e2042] [cursor=pointer]:
+                  - /url: /jobs/cat16/
+              - listitem [ref=e2043]:
+                - link "דרושים שיווק" [ref=e2044] [cursor=pointer]:
+                  - /url: /jobs/cat27/
+              - listitem [ref=e2045]:
+                - link "דרושים שירות לקוחות" [ref=e2046] [cursor=pointer]:
+                  - /url: /jobs/cat11/
+              - listitem [ref=e2047]:
+                - link "דרושים אבטחה" [ref=e2048] [cursor=pointer]:
+                  - /url: /jobs/cat25/
+              - listitem [ref=e2049]:
+                - link "דרושים תיירות" [ref=e2050] [cursor=pointer]:
+                  - /url: /jobs/cat31/
+              - listitem [ref=e2051]:
+                - link "דרושים תעשייה" [ref=e2052] [cursor=pointer]:
+                  - /url: /jobs/cat18/
+              - listitem [ref=e2053]:
+                - link "הייטק כללי" [ref=e2054] [cursor=pointer]:
+                  - /url: /jobs/cat5/
+              - listitem [ref=e2055]:
+                - link "הייטק תוכנה" [ref=e2056] [cursor=pointer]:
+                  - /url: /jobs/cat6/
+          - generic [ref=e2057]:
+            - paragraph [ref=e2058]: דרושים לפי אזורים
+            - list [ref=e2059]:
+              - listitem [ref=e2060]:
+                - link "דרושים בישראל" [ref=e2061] [cursor=pointer]:
+                  - /url: /article/150/
+              - listitem [ref=e2062]:
+                - link "דרושים תל אביב" [ref=e2063] [cursor=pointer]:
+                  - /url: /jobs/area/1/
+              - listitem [ref=e2064]:
+                - link "דרושים חולון" [ref=e2065] [cursor=pointer]:
+                  - /url: /jobs/area/3/
+              - listitem [ref=e2066]:
+                - link "דרושים ראשון לציון" [ref=e2067] [cursor=pointer]:
+                  - /url: /jobs/area/4/
+              - listitem [ref=e2068]:
+                - link "דרושים פתח תקווה" [ref=e2069] [cursor=pointer]:
+                  - /url: /jobs/area/5/
+              - listitem [ref=e2070]:
+                - link "דרושים ראש העין" [ref=e2071] [cursor=pointer]:
+                  - /url: /jobs/area/9/
+              - listitem [ref=e2072]:
+                - link "דרושים נתניה" [ref=e2073] [cursor=pointer]:
+                  - /url: /jobs/area/10/
+              - listitem [ref=e2074]:
+                - link "דרושים כפר סבא" [ref=e2075] [cursor=pointer]:
+                  - /url: /jobs/area/11/
+              - listitem [ref=e2076]:
+                - link "דרושים הרצליה" [ref=e2077] [cursor=pointer]:
+                  - /url: /jobs/area/12/
+              - listitem [ref=e2078]:
+                - link "דרושים הוד השרון" [ref=e2079] [cursor=pointer]:
+                  - /url: /jobs/area/13/
+              - listitem [ref=e2080]:
+                - link "דרושים חדרה" [ref=e2081] [cursor=pointer]:
+                  - /url: /jobs/area/14/
+              - listitem [ref=e2082]:
+                - link "דרושים חיפה" [ref=e2083] [cursor=pointer]:
+                  - /url: /jobs/area/21/
+              - listitem [ref=e2084]:
+                - link "דרושים קריות" [ref=e2085] [cursor=pointer]:
+                  - /url: /jobs/area/22/
+              - listitem [ref=e2086]:
+                - link "דרושים נהריה" [ref=e2087] [cursor=pointer]:
+                  - /url: /jobs/area/23/
+              - listitem [ref=e2088]:
+                - link "דרושים טבריה" [ref=e2089] [cursor=pointer]:
+                  - /url: /jobs/area/25/
+              - listitem [ref=e2090]:
+                - link "דרושים עפולה" [ref=e2091] [cursor=pointer]:
+                  - /url: /jobs/area/26/
+          - generic [ref=e2092]:
+            - paragraph [ref=e2093]: דרושים לפי איזורים - המשך
+            - list [ref=e2094]:
+              - listitem [ref=e2095]:
+                - link "דרושים באר שבע" [ref=e2096] [cursor=pointer]:
+                  - /url: /jobs/area/30/
+              - listitem [ref=e2097]:
+                - link "דרושים אשקלון" [ref=e2098] [cursor=pointer]:
+                  - /url: /jobs/area/31/
+              - listitem [ref=e2099]:
+                - link "דרושים אילת" [ref=e2100] [cursor=pointer]:
+                  - /url: /jobs/area/34/
+              - listitem [ref=e2101]:
+                - link "דרושים ירושלים" [ref=e2102] [cursor=pointer]:
+                  - /url: /jobs/area/18/
+              - listitem [ref=e2103]:
+                - link "דרושים בית שמש" [ref=e2104] [cursor=pointer]:
+                  - /url: /jobs/area/19/
+              - listitem [ref=e2105]:
+                - link "דרושים מעלה אדומים" [ref=e2106] [cursor=pointer]:
+                  - /url: /jobs/area/20/
+              - listitem [ref=e2107]:
+                - link "דרושים אשדוד" [ref=e2108] [cursor=pointer]:
+                  - /url: /jobs/area/15/
+              - listitem [ref=e2109]:
+                - link "דרושים רחובות" [ref=e2110] [cursor=pointer]:
+                  - /url: /jobs/area/16/
+              - listitem [ref=e2111]:
+                - link "דרושים מרכז" [ref=e2112] [cursor=pointer]:
+                  - /url: /jobs/area/1-2-3-4-5-6-7-8-9/
+              - listitem [ref=e2113]:
+                - link "דרושים ירושלים" [ref=e2114] [cursor=pointer]:
+                  - /url: /jobs/area/18-19-20/
+              - listitem [ref=e2115]:
+                - link "דרושים יהודה ושומרון" [ref=e2116] [cursor=pointer]:
+                  - /url: /jobs/area/36-37-38-39-40-41/
+              - listitem [ref=e2117]:
+                - link "דרושים צפון" [ref=e2118] [cursor=pointer]:
+                  - /url: /jobs/area/21-22-23-24-25-26-27-28-29/
+              - listitem [ref=e2119]:
+                - link "דרושים דרום" [ref=e2120] [cursor=pointer]:
+                  - /url: /jobs/area/30-31-32-33-34/
+              - listitem [ref=e2121]:
+                - link "עבודות בחול" [ref=e2122] [cursor=pointer]:
+                  - /url: /jobs/subcat/89/
+                  - text: עבודות בחו"ל
+          - generic [ref=e2123]:
+            - paragraph [ref=e2124]: חיפושים פופלריים
+            - list [ref=e2125]:
+              - listitem [ref=e2126]:
+                - link "עבודה מהבית" [ref=e2127] [cursor=pointer]:
+                  - /url: /jobs/cat19/
+              - listitem [ref=e2128]:
+                - link "יד 2" [ref=e2129] [cursor=pointer]:
+                  - /url: /דרושים-1477861-קורל-תל/
+              - listitem [ref=e2130]:
+                - link "בנק הפועלים" [ref=e2131] [cursor=pointer]:
+                  - /url: /דרושים-23179-בנק-הפועלים/
+              - listitem [ref=e2132]:
+                - link "אבטחה" [ref=e2133] [cursor=pointer]:
+                  - /url: /jobs/cat25/
+              - listitem [ref=e2134]:
+                - link "קוקה קולה" [ref=e2135] [cursor=pointer]:
+                  - /url: /דרושים-5709-החברה-המרכזית-למכירות/
+              - listitem [ref=e2136]:
+                - link "התעשייה האווירית" [ref=e2137] [cursor=pointer]:
+                  - /url: /דרושים-183961-תעשייה-אווירית/
+              - listitem [ref=e2138]:
+                - link "נהג עד 12 טון" [ref=e2139] [cursor=pointer]:
+                  - /url: /jobs/subcat/461/
+              - listitem [ref=e2140]:
+                - link "נהג מעל 15 טון" [ref=e2141] [cursor=pointer]:
+                  - /url: /jobs/subcat/557/
+              - listitem [ref=e2142]:
+                - link "סטודנטים" [ref=e2143] [cursor=pointer]:
+                  - /url: /jobs/subcat/88/
+              - listitem [ref=e2144]:
+                - link "דרושים נהגים" [ref=e2145] [cursor=pointer]:
+                  - /url: /jobs/subcat/426/
+              - listitem [ref=e2146]:
+                - link "קורות חיים" [ref=e2147] [cursor=pointer]:
+                  - /url: /קורות-חיים/
+              - listitem [ref=e2148]:
+                - link "טבלאות שכר" [ref=e2149] [cursor=pointer]:
+                  - /url: /article/87/
+              - listitem [ref=e2150]:
+                - link "מחשבון שכר" [ref=e2151] [cursor=pointer]:
+                  - /url: /calculator/
+          - generic [ref=e2152]:
+            - paragraph [ref=e2153]: דרושים IL
+            - list [ref=e2154]:
+              - listitem [ref=e2155]:
+                - link "תקנון האתר" [ref=e2156] [cursor=pointer]:
+                  - /url: /article/2/
+              - listitem [ref=e2157]:
+                - link "מדיניות הפרטיות" [ref=e2158] [cursor=pointer]:
+                  - /url: /article/103/
+              - listitem [ref=e2159]:
+                - link "הסכם מעסיקים" [ref=e2160] [cursor=pointer]:
+                  - /url: /article/151/
+              - listitem [ref=e2161]:
+                - link "הצהרת נגישות" [ref=e2162] [cursor=pointer]:
+                  - /url: /article/237/
+              - listitem [ref=e2163]:
+                - link "כל החברות" [ref=e2164] [cursor=pointer]:
+                  - /url: /companies.aspx/
+              - listitem [ref=e2165]:
+                - link "חברות בישראל" [ref=e2166] [cursor=pointer]:
+                  - /url: /article/247/
+              - listitem [ref=e2167]:
+                - link "צור קשר" [ref=e2168] [cursor=pointer]:
+                  - /url: /contactus.aspx/
+              - listitem [ref=e2169]:
+                - link "עזרה" [ref=e2170] [cursor=pointer]:
+                  - /url: /help.aspx/
+              - listitem [ref=e2171]:
+                - link "בואו לעבוד אצלנו" [ref=e2172] [cursor=pointer]:
+                  - /url: /דרושים-1055-פורטל-דרושים/
+              - listitem [ref=e2173]:
+                - link "אודות" [ref=e2174] [cursor=pointer]:
+                  - /url: /article/328/
+          - generic [ref=e2175]:
+            - paragraph [ref=e2176]: כתבות ומדריכים
+            - list [ref=e2177]:
+              - listitem [ref=e2178]:
+                - link "טבלאות שכר" [ref=e2179] [cursor=pointer]:
+                  - /url: /article/87/
+              - listitem [ref=e2180]:
+                - link "עבודה לנוער" [ref=e2181] [cursor=pointer]:
+                  - /url: /article/191/
+              - listitem [ref=e2182]:
+                - link "חיפוש עבודה" [ref=e2183] [cursor=pointer]:
+                  - /url: /article/12/
+              - listitem [ref=e2184]:
+                - link "אבטלה" [ref=e2185] [cursor=pointer]:
+                  - /url: /article/171/
+              - listitem [ref=e2186]:
+                - link "איך לכתוב קורות חיים" [ref=e2187] [cursor=pointer]:
+                  - /url: /article/13/
+              - listitem [ref=e2188]:
+                - link "איך להתכונן לראיון עבודה" [ref=e2189] [cursor=pointer]:
+                  - /url: /article/44/
+              - listitem [ref=e2190]:
+                - link "מכתב התפטרות לדוגמא" [ref=e2191] [cursor=pointer]:
+                  - /url: /article/185/
+              - listitem [ref=e2192]:
+                - link "קורות חיים באנגלית" [ref=e2193] [cursor=pointer]:
+                  - /url: /article/157/
+              - listitem [ref=e2194]:
+                - link "מכתב התפטרות" [ref=e2195] [cursor=pointer]:
+                  - /url: /article/138/
+          - generic [ref=e2197]:
+            - generic [ref=e2198]:
+              - link "instagram מעבר לאתר חיצוני נפתח בכרטיסיה חדשה" [ref=e2199] [cursor=pointer]:
+                - /url: https://instagram.com/drushim__il?igshid=NTc4MTIwNjQ2YQ==
+                - img "instagram" [ref=e2200]
+              - link "linkedin מעבר לאתר חיצוני נפתח בכרטיסיה חדשה" [ref=e2201] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/portal-drushim-israel/mycompany/?viewAsMember=true
+                - img "linkedin" [ref=e2202]
+              - link "facebook מעבר לאתר חיצוני נפתח בכרטיסיה חדשה" [ref=e2203] [cursor=pointer]:
+                - /url: https://www.facebook.com/drushim.co.il?mibextid=ZbWKwL
+                - img "facebook" [ref=e2204]
+              - link "youtube מעבר לאתר חיצוני נפתח בכרטיסיה חדשה" [ref=e2205] [cursor=pointer]:
+                - /url: https://www.youtube.com/@drushim
+                - img "youtube" [ref=e2206]
+            - generic [ref=e2207]:
+              - link "appstore מעבר לאתר חיצוני נפתח בכרטיסיה חדשה" [ref=e2208] [cursor=pointer]:
+                - /url: https://apps.apple.com/us/app/%D7%93%D7%A8%D7%95%D7%A9%D7%99%D7%9D-il/id1180529703
+                - img "appstore" [ref=e2209]
+              - link "googleplay מעבר לאתר חיצוני נפתח בכרטיסיה חדשה" [ref=e2210] [cursor=pointer]:
+                - /url: https://play.google.com/store/apps/details?id=drushim.app
+                - img "googleplay" [ref=e2211]
+      - paragraph [ref=e2214]:
+        - text: דרושים IL - מגשימים 1, פתח תקווה. ליצירת קשר
+        - link "לחץ כאן" [ref=e2215] [cursor=pointer]:
+          - /url: /contactus.aspx
+    - region "Cookie consent banner" [ref=e2216]:
+      - button "סגור הודעת עוגיות" [ref=e2217] [cursor=pointer]:
+        - img [ref=e2218]
+      - generic [ref=e2220]:
+        - heading "🍪 אוהבים עוגיות? גם אנחנו" [level=5] [ref=e2221]
+        - paragraph [ref=e2222]:
+          - text: אנחנו משתמשים בעוגיות (cookies) לשיפור חוויית הגלישה שלך, הצגת הצעות מותאמות ועוד. כמפורט
+          - link "במדיניות הפרטיות נפתח בכרטיסיה חדשה" [ref=e2223] [cursor=pointer]:
+            - /url: https://www.drushim.co.il/article/103/
+            - text: במדיניות הפרטיות
+          - text: שלנו.
+        - button "הבנתי" [ref=e2225] [cursor=pointer]
+  - status
+  - img
+  - img
