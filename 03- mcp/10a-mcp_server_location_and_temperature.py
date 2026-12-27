@@ -1,8 +1,10 @@
 import requests
-from mcp.server.fastmcp import FastMCP
+#from mcp.server.fastmcp import FastMCP # MCP1
+from mcp.server import MCPServer #MCP2
 
 # creating the MCP server
-mcp = FastMCP("WeatherService", port=8001, host="0.0.0.0")
+#mcp = FastMCP("WeatherService", port=8001, host="0.0.0.0") # MCP1
+mcp = MCPServer("WeatherService") # MCP1
 
 @mcp.tool()
 def get_current_location():
@@ -57,5 +59,6 @@ def get_weather_in_location(lat: float, lon: float) -> float:
     
 
 if __name__ == "__main__":
-    mcp.run(transport='streamable-http')
+    #mcp.run(transport='streamable-http') #MCP1
+    mcp.run(transport='streamable-http', host='localhost', port=8001) #MCP2
     
