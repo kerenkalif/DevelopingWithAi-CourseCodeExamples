@@ -3,6 +3,9 @@ from langchain_mcp_adapters.client import MultiServerMCPClient
 from langchain_anthropic import ChatAnthropic
 from langchain.agents import create_agent
 
+from dotenv import load_dotenv
+load_dotenv()
+
 async def run_with_mcp(user_message: str):
     client = MultiServerMCPClient(
     {
