@@ -1,12 +1,22 @@
 import asyncio
+import os #
+
 from mcp import ClientSession
 from mcp.client.streamable_http import streamable_http_client
+from dotenv import load_dotenv, find_dotenv
 from anthropic import Anthropic
+
+env_path = find_dotenv()
+print("ENV file:", env_path)
+
+load_dotenv()
+
+print("API key exists:", bool(os.getenv("ANTHROPIC_API_KEY")))
 
 client = Anthropic()
 
 async def run_with_mcp(user_message: str):
-    async with streamable_http_client("http://localhost:8001/mcp") as (r, w, _):
+    async with streamable_http_client("http://localhost:8001/mcp") as (r, w):
         async with ClientSession(r, w) as session:
             await session.initialize()
 
@@ -16,7 +26,7 @@ async def run_with_mcp(user_message: str):
                 {
                     "name": t.name,
                     "description": t.description,
-                    "input_schema": t.inputSchema,
+                    "input_schema": t.input_schema,
                 }
                 for t in mcp_tools
             ]
